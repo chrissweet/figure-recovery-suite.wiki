@@ -7,6 +7,15 @@ up: "[[Home_figure-recovery-suite]]"
 
 Chronological record of wiki activity.
 
+## [2026-06-18] ingest | aedes-2014 pass-3 reports (eval_r3 + full_report)
+- by: Chris Sweet via claude-code
+- Ingested two source PDFs from `docs/`:
+  - [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3): pass-3 narrower scoring report (9 pp). Per-chart per-series TP/FN/FP, corpus totals, per-chart epsilon table (4 - 25 % of axis span), match-tightness distribution on the 220 TP pairs (median 0.22, mean 0.28, max 0.96, 89.6 % within ε / 2)
+  - [Report-aedes-2014-full-report](Report-aedes-2014-full-report): full report (12 pp). Adds Pass 1 baseline + v1→v2 + Pass 2 + v2→v3 + Pass 3 iteration history, Part 2 methodology summary with the per-chart-type recipe assignments, known-limits section with the four documented failure modes, and the artifact tree
+- **Stale-claim correction** (honest reporting): the existing [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014) and [Extractor-graph-data-extraction](Extractor-graph-data-extraction) pages reported `TP/FN/FP = 221/30/18, P=0.925, R=0.880, F1=0.902, Jaccard=0.822`. Both pass-3 reports (eval_r3 page 1 + full_report page 9) report the actual measured `TP/FN/FP = 220/31/19, P=0.921, R=0.876, F1=0.898, Jaccard=0.815`. Off by one TP and counter-balancing FN/FP. The wiki was wrong. Updated both pages to match the reports; headline rounded F1 = 0.90 still holds, so Index and Home entries did not need touching for the rounded number
+- Added Methodology and Scoring-Rubric See also entries pointing into the reports: Methodology → full_report Part 2 + Pass-3 bugs; Scoring-Rubric → eval_r3 match-tightness distribution (which validates the per-chart epsilon defaults)
+- Added a new "Reports" top-level category to [index_figure-recovery-suite](index_figure-recovery-suite) and to [Home_figure-recovery-suite](Home_figure-recovery-suite) (mirrors the Index per SCHEMA's home-update rule for new top-level categories)
+
 ## [2026-06-18] lint | Home up-link, index gaps for Reference / Meta
 - by: Chris Sweet via claude-code
 - Removed dead `up: "[[WIKI-INDEX]]"` from [Home_figure-recovery-suite](Home_figure-recovery-suite); the home page is the wiki root and had a leftover template parent that pointed at a non-existent target
