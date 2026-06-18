@@ -21,4 +21,8 @@ Catalog of all wiki pages, organized by category.
 ## Extractors
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — Pure-vision (OpenCV + matplotlib) Claude Code skill from upstream `AI_skills`. Project-local install at `.claude/skills/graph-data-extraction/`. F1 = 0.90 on `aedes-aegypti-2014` (five of eight charts perfect); errors concentrate in three charts hitting documented failure modes
 
+## Reference / Meta
+- [SCHEMA figure-recovery-suite](SCHEMA_figure-recovery-suite) — Wiki conventions: page format, frontmatter, naming, cross-referencing, edges-as-interface-operations, inline body annotations (Variant 1), log entry attribution, and the ingest / query / lint operations
+- [Edge Types](Edge-Types) — Canonical 16-predicate vocabulary for typed edges (`extends`, `supports`, `criticizes`, `partOf`, `dependsOn`, `defines`, `resolvedBy`, `incorporatedInto`, `outOfScopeFor`, `precedes`, `feedsInto`, `concept`, `related`, `mentions`, `source`, `up`). Anchor target for inline `[*predicate*](Edge-Types#predicate)` carrier links
+
 <!-- Add pages here as the wiki grows -->

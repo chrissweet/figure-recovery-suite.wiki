@@ -1,6 +1,5 @@
 ---
 type: index
-up: "[[WIKI-INDEX]]"
 ---
 
 # figure-recovery-suite
