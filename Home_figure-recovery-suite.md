@@ -14,12 +14,16 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 
 ## Categories
 
-<!-- As top-level categories emerge in index_figure-recovery-suite.md, mirror their
-     headers here with 1-3 representative links per category. This is a
-     curated human-facing nav surface, not a comprehensive catalog —
-     leave that to the Index. -->
+**Methodology**
+- [Methodology Five-Phase Workflow](Methodology-Five-Phase-Workflow) — image → calibrate → extract → re-plot → deliver, with close-the-loop validation as the definition of "done"
+- [Scoring Rubric](Scoring-Rubric) — TP/FN/FP matching with per-axis tolerances; corpus aggregates (Precision / Recall / F1 / Jaccard)
+- [Calibration Schema v1.0](Calibration-Schema-v1) — JSON format every extractor emits; offset + ratios + closed-form formula + worked example
 
-*No categories yet. Add them here as the wiki grows.*
+**Corpora**
+- [Corpus aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — 8 charts, 251 GT points; surfaces 3 documented failure modes
+
+**Extractors**
+- [Extractor graph-data-extraction](Extractor-graph-data-extraction) — pure-vision Claude Code skill; F1 = 0.90 on aedes-aegypti-2014
 
 ## Getting Started
 
