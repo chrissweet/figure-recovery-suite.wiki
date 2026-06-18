@@ -6,8 +6,6 @@ derived_from:
   - "[[Methodology-Five-Phase-Workflow]]"
   - "[[Extractor-graph-data-extraction]]"
   - "[[Corpus-aedes-aegypti-2014]]"
-resolvedBy:
-  - "[[Phase-4-Audit-2026-06-18]]"
 related:
   - "[[Scoring-Rubric]]"
 tags: [phase-4, refinement, close-the-loop, gate, methodology, action-items]
@@ -25,7 +23,7 @@ Given the audit's twelve ranked action items, can the methodology be brought bac
 
 The audit identified 5 of 8 charts with severity-high mismatches the scatter-only [Scoring-Rubric](Scoring-Rubric) doesn't surface (missing trend lines, missing fit curves, missing error bars, bar-x drift). The headline F1 = 0.898 said the corpus was healthy; the visual diff said it wasn't. The audit's single highest-leverage fix was a Phase-4 gating assertion that refuses to mark a chart done while metadata acknowledges a gap.
 
-## What was done
+## Analysis
 
 ### Per-chart fixes, results-v2
 
@@ -58,7 +56,7 @@ Non-zero exit on any failure, so extractor pipelines should invoke it as the las
 
 A `run_meta.json` for each of the 8 v2 charts, declaring extraction method, layer counts, and series counts. Five of the v2 charts clean-PASS the gate; el-94 still FAILs honestly because the 27°C-squares-on-solid-curve fusion was *not* addressed in this pass (the curves were added, the scatter count was not). The audit's known-failure-mode for that case (filled markers on a same-color solid curve, validated as Recall = 0.56 in [Extractor-graph-data-extraction](Extractor-graph-data-extraction)) makes it a research problem, not a one-shot fix.
 
-## Results
+### Results
 
 Gate state, before and after:
 
@@ -79,7 +77,7 @@ Scoring (results-v2): Precision 0.894, Recall 0.873, F1 0.883, Jaccard 0.791. Co
 
 The five cleanest visual fixes (el-60-b, el-62, el-75, el-80, el-94 curves) live in side-car CSVs that the scatter-only [Scoring-Rubric](Scoring-Rubric) does not see; they neither help nor hurt the score and only show up in the gate and the visual replot.
 
-## What this evidences for the methodology
+### What this evidences for the methodology
 
 1. **The audit's premise was correct.** When the audit's gate is implemented and run, 4/8 charts on the original `results/` fail — matching the audit's per-chart verdicts exactly. The gating assertion would have force-looped those charts back into Phase 3 on the original run.
 2. **Phase 4 can be iterative again.** The 5 v2 charts that newly pass the gate each went through Phase 3 → Phase 4 → Phase 3 cycles during this pass (re-extract → view replot side by side with image.png → fix script → re-extract). The cycle is the same one the methodology specifies; what was missing was the *block* that refuses to terminate it prematurely.

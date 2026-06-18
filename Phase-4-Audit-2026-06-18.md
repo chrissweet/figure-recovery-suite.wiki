@@ -5,6 +5,8 @@ derived_from:
   - "[[Methodology-Five-Phase-Workflow]]"
   - "[[Extractor-graph-data-extraction]]"
   - "[[Corpus-aedes-aegypti-2014]]"
+resolvedBy:
+  - "[[Phase-4-Close-The-Loop-2026-06-18]]"
 related:
   - "[[Scoring-Rubric]]"
 tags: [audit, phase-4, refinement, validation, retrospective, action-items]
