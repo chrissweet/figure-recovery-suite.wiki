@@ -7,6 +7,12 @@ up: "[[Home_figure-recovery-suite]]"
 
 Chronological record of wiki activity.
 
+## [2026-06-18] lint | Home up-link, index gaps for Reference / Meta
+- by: Chris Sweet via claude-code
+- Removed dead `up: "[[WIKI-INDEX]]"` from [Home_figure-recovery-suite](Home_figure-recovery-suite); the home page is the wiki root and had a leftover template parent that pointed at a non-existent target
+- Added a "Reference / Meta" category to [index_figure-recovery-suite](index_figure-recovery-suite) and listed the two previously-uncatalogued meta pages: [SCHEMA_figure-recovery-suite](SCHEMA_figure-recovery-suite) and [Edge-Types](Edge-Types)
+- No content pages were edited; no metrics were changed. Two known-by-design exceptions left as-is: `Home.md` has no frontmatter (it's the GitHub-wiki redirect file SCHEMA explicitly marks as never edited), and the "Reference / Meta" section is a new top-level category on Index but is not promoted onto Home's curated nav (Home represents the working surface; meta-docs are reachable via the Index + the existing "See SCHEMA…" footer link)
+
 ## [2026-06-18] create | Initial methodology + corpus + extractor pages
 - by: Chris Sweet via claude-code
 - Ingested the methodology and first benchmark entries from the project repo. Four pages created:
