@@ -80,6 +80,8 @@ Five of eight charts F1 = 1.00. The remaining errors concentrate in three charts
 
 **Important caveat from a later audit** ([Phase-4 Audit 2026-06-18](Phase-4-Audit-2026-06-18)): the TP/FN/FP scoring above only counts marker points. A workflow-driven side-by-side audit of replot vs original found that **5 of 8 charts have severity-high mismatches the scorer doesn't see**: missing trend lines (el-60-b, el-75), missing fit curves (el-94, el-100), missing error bars (el-80), and continuous-pixel bar x-positions not snapped to categorical ticks (el-62, el-80). The extractor's `run3_meta.json` files self-report several of these gaps. The 12 ranked refinements live in the audit page and at `TODOS.md` in the project root.
 
+**Follow-up pass** ([Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18)): a parallel `extractors/graph-data-extraction/results-v2/aedes-aegypti-2014/` directory holds the re-extracted outputs (trend lines, fit curves, error bars, categorical x, relaxed blue filter for el-100's dense column on the dashed fit line). New scoring: Precision 0.894, Recall 0.873, F1 0.883, Jaccard 0.791 — a 0.015 F1 drop in exchange for closing seven of the eight audit-flagged charts. The eighth (el-94 27°C squares on the solid fit curve) is documented failure mode #1 below and was deferred. A new `scoring/phase4_check.py` enforces a gating assertion that refuses to mark a chart done while metadata self-reports a gap; gate state is 4/8 → 7/8 PASS between `results/` and `results-v2/`.
+
 ## Iteration history
 
 The skill evolved across three passes against the corpus, with each pass surfacing failure modes that fed back into the recipes:
@@ -117,3 +119,5 @@ Python 3 + `opencv-python-headless` + `numpy` + `matplotlib`. Optional `scikit-l
 - [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — corpus benchmarked above
 - [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) — pass-3 per-chart scoring report
 - [Report-aedes-2014-full-report](Report-aedes-2014-full-report) — adds the Pass 1 → v1→v2 → Pass 2 → v2→v3 → Pass 3 iteration history
+- [Phase-4-Audit-2026-06-18](Phase-4-Audit-2026-06-18) — retrospective that flagged 5/8 charts with severity-high visual mismatches the scorer doesn't see
+- [Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18) — follow-up pass that produced `results-v2/` and the `scoring/phase4_check.py` gate

@@ -83,16 +83,19 @@ The fix is structural, not procedural: a future extraction run should refuse to 
 
 Concrete actions, ranked by leverage:
 
-1. **Phase-4 gating assertion** (highest leverage, lowest cost). Refuse to mark a chart done while `run_meta.json` contains `"NOT extracted"`, `"known_undercount"`, or `declared_layer_count != rendered_series_count`. This single check would have force-looped el-60-b, el-75, el-80, el-94, el-100 back into Phase 3 immediately. Implement as a script in `scoring/` or as a `phase4_check.py` that runs on every extractor's results dir.
-2. **Trend/fit-line extraction pass.** After marker HSV subtraction, run a thin-line detector (skeleton + RANSAC) on residual stroke pixels and emit Line Graph rows. Closes el-60-b, el-75, el-94, el-100 in one fix.
-3. **Lower-error-cap mirroring** when occluded by bar fill (`y_lo = mean - (y_hi - mean)` with a `mirrored_lower_cap` provenance flag). Fixes el-62, partially el-80.
-4. **Bar-chart x-snap** to categorical ticks when chart is grouped/bar and offset is < half group width. Fixes el-62, el-80 x-drift.
-5. **Sync `run_meta.json` counts with the final post-Phase-3 CSV** so audit logs and shipped data can't drift apart (caught the el-100 12-vs-17 discrepancy where meta said 24°C=12 but the CSV held 17).
+1. **Phase-4 gating assertion** ✓ — implemented as `scoring/phase4_check.py`; gate state 4/8 → 7/8 PASS after the follow-up pass. See [Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18).
+2. **Trend/fit-line extraction pass** ✓ — added per-column dark-cluster and per-column color-mask curve tracing in `results-v2/`. Closed el-60-b (black trend), el-75 (red trend), el-94 (3 grayscale fit curves), el-100 (3 IF curves) visually.
+3. **Lower-error-cap mirroring** ✓ — el-62 now ships symmetric whiskers with `mirrored_lower_cap` provenance flag in `results-v2/`.
+4. **Bar-chart x-snap** ✓ — el-62 and el-80 categorical x in `results-v2/`.
+5. **Sync `run_meta.json` counts with the final post-Phase-3 CSV** — partially addressed: `results-v2/` meta files declare `counts` matching the v2 `data.csv`. Original `results/` left untouched.
+
+What remains open after the follow-up pass: el-94 27°C scatter undercount on the solid fit curve (validated failure-mode #1 of [Extractor-graph-data-extraction](Extractor-graph-data-extraction); requires §3b paired-edge curve subtraction with marker dilation). All other audit-flagged items are closed in `results-v2/`. Detailed follow-up at [Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18).
 
 Full per-chart audit and 12 detailed refinements: `docs/audits/phase4-audit-2026-06-18.json`.
 
 ## See also
 
+- [Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18) — follow-up pass that acts on this audit's actions (gate + per-chart fixes in `results-v2/`)
 - [Methodology Five-Phase Workflow](Methodology-Five-Phase-Workflow) — the methodology this audit grades against
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the extractor whose results were audited
 - [Corpus aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — the corpus audited

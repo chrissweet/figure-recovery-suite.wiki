@@ -27,6 +27,7 @@ Catalog of all wiki pages, organized by category.
 
 ## Audits & analyses
 - [Phase-4 Audit 2026-06-18](Phase-4-Audit-2026-06-18) — Workflow-driven retrospective on whether Phase 4 actually drove refinement on the corpus run. **Finding:** methodology is iterative on paper but was run as one-shot in practice; 5 of 8 charts have severity-high mismatches (missing trend lines, missing fit curves, missing error bars, bar-x drift). 12 concrete action items ranked by leverage. Raw audit JSON at `docs/audits/phase4-audit-2026-06-18.json` in the project repo. Project-root summary at `TODOS.md`
+- [Phase-4 Close-The-Loop 2026-06-18](Phase-4-Close-The-Loop-2026-06-18) — follow-up pass acting on the audit's action items. Per-chart fixes in `extractors/graph-data-extraction/results-v2/`, plus `scoring/phase4_check.py` enforcing the gating assertion. Gate state 4/8 → 7/8 PASS. The eighth (el-94 27 °C squares on the solid fit curve) is documented failure-mode #1 and was deferred. F1 0.898 → 0.883 — above the 0.88 floor, traded for closing the visual gaps
 
 ## Reference / Meta
 - [SCHEMA figure-recovery-suite](SCHEMA_figure-recovery-suite) — Wiki conventions: page format, frontmatter, naming, cross-referencing, edges-as-interface-operations, inline body annotations (Variant 1), log entry attribution, and the ingest / query / lint operations
