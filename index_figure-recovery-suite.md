@@ -25,6 +25,9 @@ Catalog of all wiki pages, organized by category.
 - [Report aedes-2014 eval-r3](Report-aedes-2014-eval-r3) — pass-3 narrower scoring report for graph-data-extraction on aedes-aegypti-2014. Per-chart per-series TP/FN/FP, corpus totals (220/31/19, F1 = 0.898), per-chart epsilon table, plot-frame pixel-coordinate table, match-tightness distribution on the 220 TP pairs (median 0.22, mean 0.28, 89.6 % within ε / 2). `docs/aedes-2014_eval_r3.pdf`
 - [Report aedes-2014 full report](Report-aedes-2014-full-report) — broader sibling: same per-chart content plus Part 1 iteration history (Pass 1 → v1→v2 → Pass 2 → v2→v3 → Pass 3, with the two Phase-4-caught bugs narrated) and Part 2 methodology summary. `docs/aedes-2014_full_report.pdf`
 
+## Audits & analyses
+- [Phase-4 Audit 2026-06-18](Phase-4-Audit-2026-06-18) — Workflow-driven retrospective on whether Phase 4 actually drove refinement on the corpus run. **Finding:** methodology is iterative on paper but was run as one-shot in practice; 5 of 8 charts have severity-high mismatches (missing trend lines, missing fit curves, missing error bars, bar-x drift). 12 concrete action items ranked by leverage. Raw audit JSON at `docs/audits/phase4-audit-2026-06-18.json` in the project repo. Project-root summary at `TODOS.md`
+
 ## Reference / Meta
 - [SCHEMA figure-recovery-suite](SCHEMA_figure-recovery-suite) — Wiki conventions: page format, frontmatter, naming, cross-referencing, edges-as-interface-operations, inline body annotations (Variant 1), log entry attribution, and the ingest / query / lint operations
 - [Edge Types](Edge-Types) — Canonical 16-predicate vocabulary for typed edges (`extends`, `supports`, `criticizes`, `partOf`, `dependsOn`, `defines`, `resolvedBy`, `incorporatedInto`, `outOfScopeFor`, `precedes`, `feedsInto`, `concept`, `related`, `mentions`, `source`, `up`). Anchor target for inline `[*predicate*](Edge-Types#predicate)` carrier links

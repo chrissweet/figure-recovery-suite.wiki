@@ -7,6 +7,15 @@ up: "[[Home_figure-recovery-suite]]"
 
 Chronological record of wiki activity.
 
+## [2026-06-18] analysis | Phase-4 audit (workflow): is the methodology actually being run iteratively?
+- by: Chris Sweet via claude-code
+- Filed [Phase-4-Audit-2026-06-18](Phase-4-Audit-2026-06-18) as a `type: analysis` page in response to the question "Is the re-plot compared to the original for refinement?" — driven by a Workflow that fanned out 8 chart-audit agents (one per chart in `aedes-aegypti-2014`) and synthesized findings. Raw audit JSON persisted at `docs/audits/phase4-audit-2026-06-18.json` in the project repo
+- **Headline finding**: methodology is iterative on paper ("Repeat Phase 3 fix → Phase 4 re-plot until the reconstruction matches"), but the current shipped artifacts show it acting as a *one-shot reporting step*. Multiple `run3_meta.json` files self-report defects ("trend line NOT extracted", "Lower error caps NOT extracted", "blue markers on the dashed line classify as dash fragments") and ship anyway. A truly iterative Phase 4 would refuse to terminate while metadata acknowledges a missing series or known undercount
+- **Per-chart verdict**: 3 of 8 read as faithful to the original (el-60-a, el-62, el-88); the other 5 (el-60-b, el-75, el-80, el-94, el-100) carry severity-high mismatches — most commonly trend/fit curves declared in ground truth but absent from replot, error bars missing or one-sided, bar x-positions on continuous pixel calibration not snapped to categorical ticks
+- **Highest-leverage action**: a Phase-4 gating assertion that refuses to mark a chart done while `run_meta.json` contains `"NOT extracted"`, `"known_undercount"`, or `declared_layer_count != rendered_series_count`. Single check would have force-looped 5 of 8 charts back into Phase 3. Implement as `scoring/phase4_check.py` and run as the last step of every extractor's pipeline. Full action list with 12 ranked items at `TODOS.md` (project root) and in the analysis page's "Open follow-ups" section
+- **Cross-references**: page declared `derived_from: Methodology-Five-Phase-Workflow, Extractor-graph-data-extraction, Corpus-aedes-aegypti-2014`. The methodology page is unchanged (the methodology is correct), but [Extractor-graph-data-extraction](Extractor-graph-data-extraction) and the project's `CLAUDE.md` were updated to forward-link to the audit so future sessions discover it on entry
+- Added an "Audits & analyses" section to [index_figure-recovery-suite](index_figure-recovery-suite) with the new page as its first entry
+
 ## [2026-06-18] ingest | aedes-2014 pass-3 reports (eval_r3 + full_report)
 - by: Chris Sweet via claude-code
 - Ingested two source PDFs from `docs/`:

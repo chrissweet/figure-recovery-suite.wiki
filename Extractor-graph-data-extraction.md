@@ -78,6 +78,8 @@ Jaccard   = 0.815
 
 Five of eight charts F1 = 1.00. The remaining errors concentrate in three charts hitting the documented failure modes above. Headline rounded F1 = 0.90. Numbers sourced from [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) and [Report-aedes-2014-full-report](Report-aedes-2014-full-report); the corresponding machine-readable score file is `extractors/graph-data-extraction/results/aedes-aegypti-2014/run3_scoring.json`.
 
+**Important caveat from a later audit** ([Phase-4 Audit 2026-06-18](Phase-4-Audit-2026-06-18)): the TP/FN/FP scoring above only counts marker points. A workflow-driven side-by-side audit of replot vs original found that **5 of 8 charts have severity-high mismatches the scorer doesn't see**: missing trend lines (el-60-b, el-75), missing fit curves (el-94, el-100), missing error bars (el-80), and continuous-pixel bar x-positions not snapped to categorical ticks (el-62, el-80). The extractor's `run3_meta.json` files self-report several of these gaps. The 12 ranked refinements live in the audit page and at `TODOS.md` in the project root.
+
 ## Iteration history
 
 The skill evolved across three passes against the corpus, with each pass surfacing failure modes that fed back into the recipes:
