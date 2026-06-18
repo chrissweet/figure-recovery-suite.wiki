@@ -66,14 +66,16 @@ The corpus surfaces these failure modes via the [Methodology-Five-Phase-Workflow
 [Extractor-graph-data-extraction](Extractor-graph-data-extraction) on this corpus:
 
 ```
-TP = 221  FN = 30  FP = 18   (GT = 251, predicted = 239)
-Precision = 0.925
-Recall    = 0.880
-F1        = 0.902
-Jaccard   = 0.822
+TP = 220  FN = 31  FP = 19   (GT = 251, predicted = 239)
+Precision = 0.921
+Recall    = 0.876
+F1        = 0.898
+Jaccard   = 0.815
 ```
 
-Five of eight charts perfect (F1 = 1.00). Errors concentrate in the three charts above.
+Five of eight charts perfect (F1 = 1.00). Errors concentrate in the three charts above. Headline rounded F1 = 0.90.
+
+Source: the corpus' two pass-3 reports — [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) and [Report-aedes-2014-full-report](Report-aedes-2014-full-report). The match-tightness distribution on the 220 TP pairs (median 0.22, mean 0.28, max 0.96, 89.6 % within ε / 2) lives in the eval_r3 report.
 
 ## License & redistribution
 
@@ -85,3 +87,5 @@ TBD. The corpus files are derived from a published paper; check the paper's lice
 - [Calibration-Schema-v1](Calibration-Schema-v1) — extractor calibration schema (not the ground-truth format)
 - [Scoring-Rubric](Scoring-Rubric) — TP/FN/FP rules, including the tolerance widening for grouped bar charts
 - [Extractor-graph-data-extraction](Extractor-graph-data-extraction) — first and so far only extractor evaluated on this corpus
+- [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) — pass-3 per-chart scoring report (narrower)
+- [Report-aedes-2014-full-report](Report-aedes-2014-full-report) — full report (adds Pass 1 / Pass 2 iteration history + methodology + artifact tree)

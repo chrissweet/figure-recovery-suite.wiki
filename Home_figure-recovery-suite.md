@@ -24,6 +24,10 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 **Extractors**
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — pure-vision Claude Code skill; F1 = 0.90 on aedes-aegypti-2014
 
+**Reports**
+- [Report aedes-2014 eval-r3](Report-aedes-2014-eval-r3) — pass-3 per-chart scoring report for graph-data-extraction on aedes-aegypti-2014
+- [Report aedes-2014 full report](Report-aedes-2014-full-report) — adds iteration history (Pass 1 / v1→v2 / Pass 2 / v2→v3 / Pass 3) and methodology summary
+
 ## Getting Started
 
 Ask your LLM to ingest key project documents:

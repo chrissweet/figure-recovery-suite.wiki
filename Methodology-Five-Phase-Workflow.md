@@ -106,3 +106,4 @@ Any extractor benchmarked here should:
 - [Scoring-Rubric](Scoring-Rubric) — how extractor outputs are scored against ground truth
 - [Extractor-graph-data-extraction](Extractor-graph-data-extraction) — the first extractor entered in the benchmark
 - [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — the first corpus, with the bugs Phase 4 caught
+- [Report-aedes-2014-full-report](Report-aedes-2014-full-report) — Part 2 summarises this workflow; Pass 3 narrates the two Phase-4-caught bugs end-to-end

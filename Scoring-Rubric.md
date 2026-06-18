@@ -122,3 +122,4 @@ Output JSON includes `totals` (corpus-level Precision / Recall / F1 / Jaccard + 
 - [Calibration-Schema-v1](Calibration-Schema-v1) — the calibration format; not scored, but tells a consumer where the points live in pixel coords
 - [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — first corpus, with tolerance defaults documented
 - [Extractor-graph-data-extraction](Extractor-graph-data-extraction) — first extractor, headline F1 = 0.90 on this rubric
+- [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) — the match-tightness distribution on the 220 TP pairs validates the per-chart epsilon defaults (89.6 % within ε / 2, max 0.96)

@@ -192,3 +192,5 @@ If `worked_example` is omitted, a default uses the midpoint of the data range.
 - [Methodology-Five-Phase-Workflow](Methodology-Five-Phase-Workflow) — Phase 5 is where this file is emitted
 - [Extractor-graph-data-extraction](Extractor-graph-data-extraction) — first extractor that produces this format
 - [Scoring-Rubric](Scoring-Rubric) — uses `data.csv` only; calibration.json is for human / downstream-tool use, not scoring
+- [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) — pass-3 report with the per-chart plot-frame pixel-coordinate table
+- [Report-aedes-2014-full-report](Report-aedes-2014-full-report) — full report including the same calibration table

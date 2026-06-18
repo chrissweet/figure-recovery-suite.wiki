@@ -68,15 +68,15 @@ The skill is honest about these in its own METHODOLOGY.md, including the el-94 2
 ```
 GT points: 251
 Predicted: 239
-TP: 221   FN: 30   FP: 18
+TP: 220   FN: 31   FP: 19
 
-Precision = 0.925
-Recall    = 0.880
-F1        = 0.902
-Jaccard   = 0.822
+Precision = 0.921
+Recall    = 0.876
+F1        = 0.898
+Jaccard   = 0.815
 ```
 
-Five of eight charts F1 = 1.00. The remaining errors concentrate in three charts hitting the documented failure modes above.
+Five of eight charts F1 = 1.00. The remaining errors concentrate in three charts hitting the documented failure modes above. Headline rounded F1 = 0.90. Numbers sourced from [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) and [Report-aedes-2014-full-report](Report-aedes-2014-full-report); the corresponding machine-readable score file is `extractors/graph-data-extraction/results/aedes-aegypti-2014/run3_scoring.json`.
 
 ## Iteration history
 
@@ -113,3 +113,5 @@ Python 3 + `opencv-python-headless` + `numpy` + `matplotlib`. Optional `scikit-l
 - [Calibration-Schema-v1](Calibration-Schema-v1) — the calibration JSON it emits in Phase 5
 - [Scoring-Rubric](Scoring-Rubric) — how its `data.csv` is graded
 - [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — corpus benchmarked above
+- [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) — pass-3 per-chart scoring report
+- [Report-aedes-2014-full-report](Report-aedes-2014-full-report) — adds the Pass 1 → v1→v2 → Pass 2 → v2→v3 → Pass 3 iteration history
