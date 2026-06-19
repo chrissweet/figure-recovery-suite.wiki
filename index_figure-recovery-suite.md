@@ -23,6 +23,7 @@ Catalog of all wiki pages, organized by category.
 
 ## Reports
 - [Report aedes-2014 eval-r3](Report-aedes-2014-eval-r3) — pass-3 narrower scoring report for graph-data-extraction on aedes-aegypti-2014. Per-chart per-series TP/FN/FP, corpus totals (220/31/19, F1 = 0.898), per-chart epsilon table, plot-frame pixel-coordinate table, match-tightness distribution on the 220 TP pairs (median 0.22, mean 0.28, 89.6 % within ε / 2). `docs/aedes-2014_eval_r3.pdf`
+- [Report aedes-2014 eval-r4](Report-aedes-2014-eval-r4) — successor to r3, covering everything done on the project repo's `image-matching-extraction` branch. Adds matched-frame overlays per chart, the per-element verifier results (439/476 = 92.2 % pass, el-94 at 1.00), the methodology evolution narrative (r3 → v4 path through three phases), and the el-94 defect-closure step-by-step. **Combined F1 0.898 (r3) → 0.912 (v4)**; no remaining open extraction defects on the corpus. `docs/aedes-2014_eval_r4.pdf`
 - [Report aedes-2014 full report](Report-aedes-2014-full-report) — broader sibling: same per-chart content plus Part 1 iteration history (Pass 1 → v1→v2 → Pass 2 → v2→v3 → Pass 3, with the two Phase-4-caught bugs narrated) and Part 2 methodology summary. `docs/aedes-2014_full_report.pdf`
 
 ## Audits & analyses
