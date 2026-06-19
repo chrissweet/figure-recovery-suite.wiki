@@ -17,6 +17,7 @@ Catalog of all wiki pages, organized by category.
 
 ## Corpora
 - [Corpus aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — 8 charts from a paper on *Aedes aegypti* parity and longevity. 251 ground-truth data points across 8 charts (line plots, scatters, grouped bar charts, grayscale shape scatters, scatters with same-color fit curves). Documents known label-mismatch quirks and the three series where current extractors hit documented failure modes
+- [Corpus synthetic-r4-1](Corpus-synthetic-r4-1) — 10 matplotlib-generated charts (2026-06-19), each engineered to stress one extractor recipe section or verifier predicate. Exact GT via `ax.transData.transform()`. Charts cover: linear/log scales, simple/grouped/stacked bars, asymmetric error bars on both axes, dual y-axes, percent + scientific-notation ticks with offset, open-marker / same-color-fit-line fusion, same-color crossing curves. Complement to the real-corpus benchmark: synthetic separates algorithm correctness from parameter assumptions
 
 ## Extractors
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — Pure-vision (OpenCV + matplotlib) Claude Code skill from upstream `AI_skills`. Project-local install at `.claude/skills/graph-data-extraction/`. F1 = 0.90 on `aedes-aegypti-2014` (five of eight charts perfect); errors concentrate in three charts hitting documented failure modes
