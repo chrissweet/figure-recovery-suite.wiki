@@ -14,7 +14,9 @@ tags: [report, r5, aedes-2014, synthetic-r4-1, scoring, per-chart, conventions, 
 
 # Report: r5 Evaluation Report (eval_r5)
 
-Successor to the [r4 report](Report-aedes-2014-eval-r4), covering the [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014) plus the new [Corpus-synthetic-r4-1](Corpus-synthetic-r4-1) at the r5 release point. Lives at `docs/eval_r5.pdf` (committed alongside the markdown source `docs/eval_r5.md`). 19 pp.
+Successor to the [r4 report](Report-aedes-2014-eval-r4), covering the [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014) plus the new [Corpus-synthetic-r4-1](Corpus-synthetic-r4-1) at the r5 release point. Lives at `docs/eval_r5.pdf` (committed alongside the markdown source `docs/eval_r5.md`). 27 pp.
+
+**Per-chart treatment for both corpora**: each chart gets its own section with source-image / reconstruction side-by-side composite at the same scale, what it stresses, and per-chart F1 + verifier numbers. Per-chart composites in `docs/figs/{el-*,synth_*}_compare.png` via `docs/build_compare_figs.py` (aedes) and `docs/build_compare_figs_synthetic.py` (synthetic).
 
 ## Headline
 
