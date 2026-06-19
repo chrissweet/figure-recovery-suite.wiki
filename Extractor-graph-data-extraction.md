@@ -82,6 +82,17 @@ Five of eight charts F1 = 1.00. The remaining errors concentrate in three charts
 
 **Follow-up pass** ([Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18)): a parallel `extractors/graph-data-extraction/results-v2/aedes-aegypti-2014/` directory holds the re-extracted outputs (trend lines, fit curves, error bars, categorical x, relaxed blue filter for el-100's dense column on the dashed fit line). New scoring: Precision 0.894, Recall 0.873, F1 0.883, Jaccard 0.791 — a 0.015 F1 drop in exchange for closing seven of the eight audit-flagged charts. The eighth (el-94 27°C squares on the solid fit curve) is documented failure mode #1 below and was deferred. A new `scoring/phase4_check.py` enforces a gating assertion that refuses to mark a chart done while metadata self-reports a gap; gate state is 4/8 → 7/8 PASS between `results/` and `results-v2/`.
 
+**v3 corpus sweep** (2026-06-19): a third `results-v3/aedes-aegypti-2014/` directory holds the full corpus re-extracted under the cumulative TDD lessons (V_max=255, line/spline layered `data.csv`, `chart_metadata.json`, audit-row-7 27 °C fix, etc.). The layer-aware `scoring/score_data.py` reports:
+
+| layer    | results/  | results-v2/ | results-v3/ |
+|----------|-----------|-------------|-------------|
+| scatter  | 0.890     | 0.869       | **0.903**   |
+| curves   | 0.000     | 0.890       | **0.924**   |
+| errbars  | 0.000     | 0.914       | **0.914**   |
+| **combined** | **0.630** | **0.879** | **0.912**   |
+
+Cumulative lift over the audit-time baseline: **+0.282 combined F1**. The scatter gain comes from el-94's audit-row-7 fix (27 °C series 14 → 25 markers) and el-88's three phantom legend rows being dropped; the curves gain comes from the layered `data.csv` schema letting the scorer grade trend lines and fit curves directly. Errbars unchanged from v2.
+
 ## Iteration history
 
 The skill evolved across three passes against the corpus, with each pass surfacing failure modes that fed back into the recipes:
