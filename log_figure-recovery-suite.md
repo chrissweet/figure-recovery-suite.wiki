@@ -7,6 +7,14 @@ up: "[[Home_figure-recovery-suite]]"
 
 Chronological record of wiki activity.
 
+## [2026-06-18] update | Decision: Phase-4 verification moves to pixel-frame overlay
+- by: Chris Sweet via claude-code
+- Filed [Decision-Pixel-Frame-Verification-2026-06-18](Decision-Pixel-Frame-Verification-2026-06-18) as a `type: decision` page. Captures a methodology shift: the by-eye side-by-side replot check ([Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18)) only verifies *element existence*, because `replot.png` lives in a different coordinate frame (different axis padding, font widths, aspect) than `image.png`. The new Phase-4 check renders every detected pixel-space artifact (axis line, tick centers, marker centroids, line endpoints, curve samples, bar tops, error-bar caps, legend box) on a copy of `image.png` at its detected (col, row) and verifies coincidence within a per-element epsilon
+- **Trigger**: the user asked what comparison signal the side-by-side replot was actually giving. I had to admit the only thing I'd been checking was *existence*, which the source image alone already tells you. The replot as a fresh matplotlib figure adds no Phase-4 evidence. The pixel-frame overlay does
+- **Properties of the new check**: (1) same coordinate frame as source — direct coincidence test; (2) per-artifact — each pipeline decision is independently testable, so a discrepancy surfaces *which step* failed; (3) per-element epsilon (sub-pixel axes, 2-3 px markers, 5-10 px line endpoints); (4) no ground truth required, which means it transfers to charts in the wild; (5) automatable as a coverage metric (count source dark pixels within epsilon of each detected artifact)
+- **The numerical [Scoring-Rubric](Scoring-Rubric) is retained alongside, not replaced**: numerical scoring grades data fidelity when GT is available; pixel-frame overlay verifies extraction quality when it is not. Implementation lives on the project repo's `image-matching-extraction` branch (just created); wiki stays on master throughout
+- **Cross-references**: new page declares `derived_from: Phase-4-Close-The-Loop-2026-06-18, Methodology-Five-Phase-Workflow, Extractor-graph-data-extraction` and `decided_at: 2026-06-18`. Added a new "Decisions" top-level category to [index_figure-recovery-suite](index_figure-recovery-suite) for this page (and future decisions); Home not updated yet — single decision page is not yet enough to justify a Home-level category nav
+
 ## [2026-06-18] ingest | Phase-4 close-the-loop pass: acted on the audit (gate + results-v2)
 - by: Chris Sweet via claude-code
 - Filed [Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18) as a `type: analysis` page closing loops from the morning's [Phase-4-Audit-2026-06-18](Phase-4-Audit-2026-06-18). Records the follow-up pass that acted on the audit's twelve ranked action items
