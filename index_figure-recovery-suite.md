@@ -32,6 +32,9 @@ Catalog of all wiki pages, organized by category.
 ## Decisions
 - [Decision: Pixel-Frame Verification 2026-06-18](Decision-Pixel-Frame-Verification-2026-06-18) — Phase 4's closed-loop check moves from "render fresh matplotlib `replot.png` and compare side by side with `image.png`" to "draw each detected pixel-space artifact (axes, ticks, markers, lines, curves, error caps, legend box) on a copy of `image.png` as `overlay.png` and check per-element coincidence within an epsilon." Side-by-side only verified element existence; pixel-frame overlay catches calibration drift, classification, and count errors and does not require ground truth. Implemented on project repo branch `image-matching-extraction`
 
+## Skill Validation
+- [TDD el-60-a 2026-06-19](TDD-el-60-a-2026-06-19) — first per-chart TDD pass under the matched-frame Phase-4 methodology. Five sequential steps (markers / tick-grid drift / marker precision / connecting lines / axis data) on a chart previously marked ✓ by eye. Surfaced three real refinements the by-eye check could not have caught: `V_max=255` to match pure-primary palettes, `§3a` now emits the line layer (validated point-to-point), and `chart_metadata.json` as a first-class deliverable. All three backported to the skill on branch `image-matching-extraction` (commit `b46b790`)
+
 ## Reference / Meta
 - [SCHEMA figure-recovery-suite](SCHEMA_figure-recovery-suite) — Wiki conventions: page format, frontmatter, naming, cross-referencing, edges-as-interface-operations, inline body annotations (Variant 1), log entry attribution, and the ingest / query / lint operations
 - [Edge Types](Edge-Types) — Canonical 16-predicate vocabulary for typed edges (`extends`, `supports`, `criticizes`, `partOf`, `dependsOn`, `defines`, `resolvedBy`, `incorporatedInto`, `outOfScopeFor`, `precedes`, `feedsInto`, `concept`, `related`, `mentions`, `source`, `up`). Anchor target for inline `[*predicate*](Edge-Types#predicate)` carrier links
