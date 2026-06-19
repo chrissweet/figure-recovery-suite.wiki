@@ -7,6 +7,15 @@ up: "[[Home_figure-recovery-suite]]"
 
 Chronological record of wiki activity.
 
+## [2026-06-19] ingest | r5 evaluation report + extraction completed on synthetic charts 1, 4, 10
+- by: Chris Sweet via claude-code
+- Three parallel subagent extractions filled the remaining synthetic-r4-1 charts the v3 sweep hadn't covered. Each agent received only `image.png` (GT files explicitly forbidden). Results: 01-linear-scatter F1 = 1.000 (37 markers in 3 series); 04-log-y-line F1 = 0.979 (log10 calibration recognised from powers-of-10 ticks; 184 + 131 samples per series; 5 of 120 GT samples missed at very-low-x end of power-law trace); 10-crossing-curves F1 = 1.000 (51 samples per series via `trace_with_continuity` unique-pair / slope_window=15, mean &#124;Δy&#124; 0.006 against best-fit analytic curves). Project repo branch `main` commit `a2e6901`
+- **Synthetic combined F1 = 0.995** (527 TP / 5 FN / 0 FP across 10 charts). 9 charts at F1 = 1.000; chart 04 at 0.979. Per-element verifier: synthetic 301/341 = 88.3 %, aedes unchanged at 439/476 = 92.2 %, combined 740/827 = 89.5 %
+- **Generator fix for chart 04**: GT series names changed from snake_case identifiers (`exp_decay` / `power_law`) to the legend-label prefixes (`Exponential` / `Power law`). Convention 2 in [SKILL.md Phase 5](../../.claude/skills/graph-data-extraction/SKILL.md) made the convention explicit; the generator was the one drifting, not the extractor
+- **Per-chart tolerance entry widened** for `04-log-y-line` to `y_tol = 15`. The y-axis spans 5 decades; absolute tolerance at the high end (1000) needs to absorb a 1% relative-error budget that's 10 absolute. Tracked as open work: log-aware scorer tolerance would be the proper fix
+- **New page [Report-eval-r5](Report-eval-r5)**: `type: source-summary`, indexed under "Reports" in [index_figure-recovery-suite](index_figure-recovery-suite). Captures both corpora's headline numbers, per-chart F1 table, methodology framing (the two-corpus pattern: synthetic catches algorithm correctness, real catches parameter assumptions, together catch contract drift), and open work
+- **Report files**: `docs/eval_r5.md` and `docs/eval_r5.pdf` (19 pp). Per-chart side-by-side composites in `docs/figs/synth_*_compare.png` via the new `docs/build_compare_figs_synthetic.py` (parallel to `build_compare_figs.py` for aedes)
+
 ## [2026-06-19] release | r5 tagged on main + skill conventions backported
 - by: Chris Sweet via claude-code
 - Branch `synthetic-corpus` merged to `main` via `--no-ff` (merge commit on main). **Tagged as `r5`** on the project repo. r5 carries: the 10-chart synthetic-r4-1 corpus, `trace_with_continuity()` with per-curve seed-col guard, the scorer/verifier contract-layer patches (cat-x, dual-y, dict-legend, ErrorBarLayer routing, three-bucket scoring, per-chart tolerances for synthetic, `map_series` rewrite). Headline at r5: synthetic combined F1 = 1.000 (215/0/0 across scatter / curves / errbars); aedes unchanged at 0.899; combined verifier 637/719 = 88.6 % across both corpora
