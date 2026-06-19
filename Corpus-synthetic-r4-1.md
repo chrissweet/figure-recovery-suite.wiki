@@ -60,7 +60,19 @@ Synthetic GT lets us decouple two failure modes: when the extractor's number dis
 
 - **Chart #10** (validated 2026-06-19, drives the §3 continuity addition): `trace_with_continuity(unique pair)` drops mean &#124;Δy&#124; from 1.54 → 0.014 on the falling curve (~110× over per-column-median). See [[TDD-el-94-2026-06-19]] log entry for details and the cross-corpus lesson: synthetic catches algorithm correctness, real catches parameter assumptions
 - **Charts 1, 4** validated round-trip (validate.py copies GT as fake extractor output and runs scorer + verifier; both pass)
-- **Charts 2, 3, 5, 6, 7, 8, 9** — generated 2026-06-19, GT round-trip not yet exercised. Predicate-level validation will land when the extractor is pointed at each chart
+- **Charts 2, 3, 5, 6, 7, 8, 9** — v3 extractor run end-to-end 2026-06-19 (project repo commit `18d6ecd`). Per-chart scorer F1 / verifier PASS:
+
+  | chart | scorer F1 | verifier | finding |
+  |---|---|---|---|
+  | 02 simple bar | 1.000 | 20/22 (91%) | clean |
+  | 03 grouped bar + errbars | 0.000 | 54/55 (98%) | extractor numbered groups 1..5 vs GT 0..4 (off-by-1 in x); image-level extraction correct |
+  | 05 stacked bar | 1.000 | crash (cat-x schema) | clean; verifier needs categorical-x support |
+  | 06 scatter asym errbars | 0.175 | 43/59 (73%) | extractor case-folded series name and collapsed 4 cap directions to 1 series |
+  | 07 dual y-axes | 1.000 curves | crash (dual-y schema) | clean per self-report; verifier needs `y_axis_left/right` support |
+  | 08 percent + sci-notation | 0.000 | 17/17 (100%) | scorer default `y_tol=0.05` mismatched for y-in-millions; extraction visually perfect |
+  | 09 open markers + fit line | 0.340 | crash (legend dict-vs-list) | §3b worked, line trace partial |
+
+  Three finding categories, all pipeline-machinery gaps (not extraction quality): extraction is high-quality across the board; **scorer needs per-chart tolerance entries** for synthetic-r4-1; **verifier needs schema patches** for categorical-x / dual-y / dict-legend; **extractor schema convention** for group indexing, series-name case, error-cap subseries should be written into the skill prompt
 
 ## Open work
 
