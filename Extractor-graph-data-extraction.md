@@ -104,6 +104,7 @@ The skill evolved across three passes against the corpus, with each pass surfaci
 - **Pass 2** — el-88 and el-100 went rough → clean. el-94 partially improved.
 - **Skill update v2 → v3** — added §3b fit-curve subtraction and the honest "what this covers vs not" assessment.
 - **Pass 3** (final scoring) — el-94 30°C improved; 27°C still failed (the validated filled-on-solid-curve case). Two bugs caught at Phase 4: §3b mis-applied to el-88 (no fit curves), and a bar-chart replot filter that dropped GC1/GC3.
+- **Skill update v3 → v4** (2026-06-19, project repo commit `2c0fbff` on `main`, post-r5) — five `data.csv` schema conventions added to SKILL.md Phase 5, derived from the [Corpus-synthetic-r4-1](Corpus-synthetic-r4-1) v3 run which exposed contract drifts the aedes corpus could not (because hand-transcribed GT had its own ambiguity): (1) categorical x is 0-indexed; (2) preserve series-name case; (3) error caps as separate per-direction series in `ErrorBarLayer` with reserved names `y_err_upper` / `y_err_lower` / `x_err_left` / `x_err_right`; (4) grouped-bar x is each bar's CENTER (group + offset_i), not the group tick center; (5) dual y-axes use an `axis` column on data rows and `axis_calibration.y_axis_left` / `y_axis_right` in calibration. Parallel call-outs in recipe §4 (bar chart) and §2a (error bars). Each convention ties to a specific synthetic chart that surfaced its absence.
 
 Full history in `docs/aedes-2014_full_report.pdf`. The bug-discovery story is the strongest argument for the Phase-4 close-the-loop rule.
 

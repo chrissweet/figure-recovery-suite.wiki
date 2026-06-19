@@ -7,6 +7,18 @@ up: "[[Home_figure-recovery-suite]]"
 
 Chronological record of wiki activity.
 
+## [2026-06-19] release | r5 tagged on main + skill conventions backported
+- by: Chris Sweet via claude-code
+- Branch `synthetic-corpus` merged to `main` via `--no-ff` (merge commit on main). **Tagged as `r5`** on the project repo. r5 carries: the 10-chart synthetic-r4-1 corpus, `trace_with_continuity()` with per-curve seed-col guard, the scorer/verifier contract-layer patches (cat-x, dual-y, dict-legend, ErrorBarLayer routing, three-bucket scoring, per-chart tolerances for synthetic, `map_series` rewrite). Headline at r5: synthetic combined F1 = 1.000 (215/0/0 across scatter / curves / errbars); aedes unchanged at 0.899; combined verifier 637/719 = 88.6 % across both corpora
+- **Post-r5 skill backport** (commit `2c0fbff` on main): five `data.csv` schema conventions added to SKILL.md Phase 5, with parallel call-outs in recipe §4 (bar chart) and §2a (error bars). Each one tied to the concrete chart that surfaced it:
+  - **Convention 1** — categorical x is 0-indexed (`np.arange(N)`, not 1..N). Chart 3 + 5 shifted by +1 and every y paired with the wrong group; F1 = 0.000 on perfect-looking extractions until x_tol was widened
+  - **Convention 2** — series-name case preservation. Chart 6 case-folded `Measurement` → `measurement` and collapsed 4 cap directions into 1 series
+  - **Convention 3** — error caps as separate per-direction series with reserved names (`y_err_upper`, `y_err_lower`, `x_err_left`, `x_err_right`) in an `ErrorBarLayer`. Chart 6 with asymmetric x AND y stresses all four
+  - **Convention 4** — grouped bars: emit each bar's x as its CENTER (`group + offset_i`), not the group tick center. The el-62 / el-80 verifier failure mode; chart 3 locks it in
+  - **Convention 5** — dual y-axes: add an `axis` column (`"left"` / `"right"`) to data rows; calibration carries `axis_calibration.y_axis_left` / `y_axis_right` alongside `x_axis`. Chart 7 stresses this
+- **Why the backport matters**: every gap was a contract drift, not a vision-pipeline bug. The skill now tells the extractor what the scorer / verifier expect from the start, so the next time the extractor is pointed at a new corpus, the schema matches by construction instead of needing a post-hoc tolerance widening or re-extraction
+- **Open follow-ups**: r5 report deferred until a second real-world corpus produces new data to anchor on; running a second real-world corpus through the now-stricter pipeline is the natural next leverage point
+
 ## [2026-06-19] update | synthetic-r4-1 pipeline-machinery gaps closed; combined F1 0.490 → 1.000
 - by: Chris Sweet via claude-code
 - All six findings from the earlier "3 finding categories" entry resolved. Project repo branch `synthetic-corpus` commit `934445a`. Synthetic-r4-1 combined F1 0.490 → 1.000 (215 TP / 0 FN / 0 FP), every layer perfect: scatter 71/71, curves 82/82, errbars 62/62. Aedes-aegypti-2014 unchanged at F1 = 0.899 (the earlier 0.912 was a different snapshot; both old and new scorer produce 0.899 on the current v3 outputs)
