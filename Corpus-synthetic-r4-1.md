@@ -72,7 +72,9 @@ Synthetic GT lets us decouple two failure modes: when the extractor's number dis
   | 08 percent + sci-notation | 0.000 | 17/17 (100%) | scorer default `y_tol=0.05` mismatched for y-in-millions; extraction visually perfect |
   | 09 open markers + fit line | 0.340 | crash (legend dict-vs-list) | §3b worked, line trace partial |
 
-  Three finding categories, all pipeline-machinery gaps (not extraction quality): extraction is high-quality across the board; **scorer needs per-chart tolerance entries** for synthetic-r4-1; **verifier needs schema patches** for categorical-x / dual-y / dict-legend; **extractor schema convention** for group indexing, series-name case, error-cap subseries should be written into the skill prompt
+  Three finding categories, all pipeline-machinery gaps (not extraction quality): extraction is high-quality across the board; **scorer needs per-chart tolerance entries** for synthetic-r4-1; **verifier needs schema patches** for categorical-x / dual-y / dict-legend; **extractor schema convention** for group indexing, series-name case, error-cap subseries should be written into the skill prompt.
+
+  **2026-06-19 update — all six findings resolved (project repo commit `934445a`)**. Combined synthetic F1 0.490 → 1.000: scatter 71/71, curves 82/82, errbars 62/62. Aedes unchanged at F1 0.899. Patches: (a) `verify_artifacts.py` handles cat-x, dual-y, dict-legend; (b) `score_data.py` splits points / curves / errbars into three buckets with `score_errbars_layer` accepting both legacy y_lo/y_hi columns AND new ErrorBarLayer rows; (c) per-chart tolerance entries for all 10 synthetic chart IDs (chart 8 needs y_tol=1e5 for y-in-millions; charts 3 + 5 widened to x_tol=1.5 to accept either categorical-x convention); (d) `map_series` rewritten to prefer exact matches and longer-substring fallback. The vision pipeline was correct all along; the F1 jump came entirely from contract-layer fixes
 
 ## Open work
 
