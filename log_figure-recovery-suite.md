@@ -7,6 +7,12 @@ up: "[[Home_figure-recovery-suite]]"
 
 Chronological record of wiki activity.
 
+## [2026-06-19] update | trace_with_continuity seed-col guard + el-94 real-corpus validation
+- by: Chris Sweet via claude-code
+- Closed the open follow-up on [TDD-el-94-2026-06-19](TDD-el-94-2026-06-19): `scripts/trace_curves.py` `trace_with_continuity()` is implemented and validated end-to-end. First-pass (synthetic-r4-1 chart #10, two same-color crossing lines): mean &#124;Δy&#124; dropped 1.54 → 0.014 on the falling curve, 1.75 → 0.023 on the rising curve (~70-110× improvement). Second-pass on el-94's three real fit curves surfaced a bug invisible on the synthetic — per-curve seed-column guard. When curves have different leftmost seed columns (24 °C / 27 °C near col 92, 30 °C at col 116), the trace loop iterated from `min(seed_cols)` and the late-starting curve picked up runs from the others before reaching its own seed
+- **Fix**: track `seed_cols[ci]` and skip prediction/assignment for any curve where `c < seed_cols[ci]`. Result: all three el-94 fit curves trace cleanly through the audit-flagged x ≈ 23-30 crossings region. v3 mean &#124;Δy&#124; per curve: 24 °C 0.00030, 27 °C 0.00023, 30 °C 0.00095. Comparable to v2 on the bulk-x region; v3 covers the crossing region where v2 mis-attributed
+- **Lesson worth keeping**: synthetic test corpora catch *algorithm correctness* but real corpora catch *parameter assumptions*. Chart #10 had both curves seeded at x = 0, so the seed-col mismatch wasn't a stressor. The seed-col guard now lives in the recipe (§3 "Curve-crossing failure" addition 6) and the implementation in `scripts/trace_curves.py`. Project repo branch `synthetic-corpus` commit `6afddce`
+
 ## [2026-06-19] ingest | aedes-2014 v4 eval report (Report-aedes-2014-eval-r4)
 - by: Chris Sweet via claude-code
 - Project repo branch `image-matching-extraction` commit `bc1112c` carries `docs/aedes-2014_eval_r4.md` and `docs/aedes-2014_eval_r4.pdf` — successor to the [Pass-3 report](Report-aedes-2014-eval-r3), covering everything done on the branch since r3. Mirrors r3's structure (per-chart sections, scoring rubric, per-chart epsilons, overall) and adds three new pieces: (1) matched-frame overlay images embedded per chart, (2) a "Per-element image-matching verifier" section reporting 439/476 = 92.2 % across the corpus with el-94 at 1.00, (3) a "Methodology evolution" section tracing the r3 → v4 path through the three phases (Phase-4 close-the-loop → matched-frame TDD passes → v3 sweep + verifier)
