@@ -93,6 +93,8 @@ Concrete actions, ranked by leverage:
 
 What remains open after the follow-up pass: el-94 27°C scatter undercount on the solid fit curve (validated failure-mode #1 of [Extractor-graph-data-extraction](Extractor-graph-data-extraction); requires §3b paired-edge curve subtraction with marker dilation). All other audit-flagged items are closed in `results-v2/`. Detailed follow-up at [Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18).
 
+**Update (2026-06-19):** the last open item — el-94 27 °C undercount, audit row 7 — is now **closed**. The [TDD el-94 pass](TDD-el-94-2026-06-19) implemented the fix on branch `image-matching-extraction` (commit `74ca3e2`). 27 °C series goes from 14 detected (Recall = 0.56) to **25 detected** (matches audit's expected truth count); matched-frame overlay confirms every source gray square from x = 14 to x = 38 is now ringed. Audit's recommended kernel orientation was wrong (suggested `1×5` horizontal opening; actual fix is `3×1` vertical opening followed by `2×2` dilation), but the underlying intuition — opening to remove the line, dilation to restore the square — was correct. Failure mode #1 of the extractor is no longer documented as open.
+
 Full per-chart audit and 12 detailed refinements: `docs/audits/phase4-audit-2026-06-18.json`.
 
 ## See also

@@ -56,12 +56,12 @@ The skill calls out hazards directly inline in METHODOLOGY.md and the recipe pag
 
 These are the ones validated on [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014):
 
-1. **Filled markers sitting on a solid same-color curve** — fundamentally not fixable column-wise, because inside the marker's own columns there's no "outside the marker" to use as evidence. Validated on el-94 27°C, Recall = 0.56.
+1. **Filled markers sitting on a solid same-color curve** — ~~fundamentally not fixable column-wise, because inside the marker's own columns there's no "outside the marker" to use as evidence. Validated on el-94 27°C, Recall = 0.56.~~ **Closed 2026-06-19**: the [TDD el-94 pass](TDD-el-94-2026-06-19) implemented a 3×1 vertical opening + 2×2 dilation fix on branch `image-matching-extraction`. 27 °C series went from 14 detected to 25 — matches the audit's expected truth count. The fix lives in `references/extraction_recipes.md §3b` as a new "Filled-square markers fused with a same-color solid curve" subsection.
 2. **Dotted curves with marker-height-spaced dots** — pair-preservation keeps them as phantom open markers.
 3. **Steep curves** — at near-vertical sections, per-column thickness exceeds `thin_h` and the curve gets classified as "thick = marker" and preserved.
-4. **Crossing curves** — two thin runs at marker-height spacing get preserved as a phantom open marker.
+4. **Crossing curves** — two thin runs at marker-height spacing get preserved as a phantom open marker. (Partially addressed 2026-06-19 with §3 `trace_with_continuity()`, validated on el-94 fit curves — still untested on the marker-mimicking variant.)
 
-The skill is honest about these in its own METHODOLOGY.md, including the el-94 27°C recall number.
+The skill is honest about these in its own METHODOLOGY.md.
 
 ## Performance on aedes-aegypti-2014
 
