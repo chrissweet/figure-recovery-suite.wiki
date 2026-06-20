@@ -63,3 +63,4 @@ See [Report-owid-r6-1-eval-r1](Report-owid-r6-1-eval-r1) for the full evaluation
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the extractor; r6-1 was the first corpus to test the v4 conventions outside of synthetic
 - [Report owid-r6-1 eval-r1](Report-owid-r6-1-eval-r1) — the first-pass evaluation, no patches
 - [Report eval-r5](Report-eval-r5) — predecessor report that named the second-corpus follow-up as next leverage point
+- [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — the test-harness rules; the r1 mis-reading of this corpus's F1 = 0.048 is what prompted them

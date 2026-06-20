@@ -7,6 +7,15 @@ up: "[[Home_figure-recovery-suite]]"
 
 Chronological record of wiki activity.
 
+## [2026-06-20] decision | Test-Harness Principles set by user after owid-r1 mis-reading
+- by: Chris Sweet via claude-code
+- New page [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) (`type: decision`). Three operating principles for every future test-harness run, prompted by the [r1 owid report](Report-owid-r6-1-eval-r1) whose F1 = 0.048 headline conflated extraction quality with output-format choices (4 of 10 charts contributed 0 because the scorer couldn't compare wide-format extractor output against long-format GT, not because extraction failed)
+- **Principle 1** — objective is accuracy AND recall of the extracted graph data; replot-similarity is a *diagnostic in service of* the objective, NOT the deliverable
+- **Principle 2** — extract → replot → compare ([Methodology-Five-Phase-Workflow](Methodology-Five-Phase-Workflow), [Decision-Pixel-Frame-Verification-2026-06-18](Decision-Pixel-Frame-Verification-2026-06-18)) is the methodology that drives accuracy/recall up; its artifacts serve the objective
+- **Principle 3** — GT format is irrelevant to extraction. Pre-extraction protocol for the harness: (a) read the GT format and analyse, (b) determine if rationalisation between extractor's expected schema and GT's representation is possible, (c) if not rationalisable, skip the chart and flag the user (do NOT score as F1 = 0). **CRITICAL**: GT must never feed back into extraction (no GT shown to subagents, no per-chart parameter tuning to hit GT values, no iteration on GT). The test must be representative of real-world use where GT is unavailable. What IS allowed to read GT: the scorer (e.g., tolerance derived from GT y_range), fuzzy series-name matching, corpus design
+- **Tolerance default** set at 2 % of y_range; revisit trigger named: tighten toward 1 % once the extractor regularly achieves < 1 % observed error on the training-set corpora
+- **Back-references added** on: [Methodology-Five-Phase-Workflow](Methodology-Five-Phase-Workflow), [Scoring-Rubric](Scoring-Rubric), [Decision-Pixel-Frame-Verification-2026-06-18](Decision-Pixel-Frame-Verification-2026-06-18), [Report-owid-r6-1-eval-r1](Report-owid-r6-1-eval-r1). Index updated under Decisions
+
 ## [2026-06-20] ingest | owid-r6-1 second real-world corpus + r1 evaluation (no patches, honest baseline)
 - by: Chris Sweet via claude-code
 - 10-chart corpus assembled from [Our World in Data](https://ourworldindata.org/) to stress chart types aedes doesn't have: stacked area, log-x scatter, percent y, SI-suffix tick labels, BCE x-axis, dollar tick labels, many-crossing line plots. GT downloaded directly from OWID's CSV API (`{slug}.csv?csvType=filtered&tab=chart`) — no human transcription. 8144 GT rows across visible series. Project repo branch `main` commit `f9fe20c`

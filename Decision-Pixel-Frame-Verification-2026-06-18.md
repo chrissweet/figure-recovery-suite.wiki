@@ -99,3 +99,4 @@ Initial per-element epsilon table (to be tuned on the corpus during step 4 of th
 - [Methodology-Five-Phase-Workflow](Methodology-Five-Phase-Workflow) — the methodology this decision amends at Phase 4
 - [Extractor-graph-data-extraction](Extractor-graph-data-extraction) — the extractor the new approach will be evaluated against on the `image-matching-extraction` branch
 - [Scoring-Rubric](Scoring-Rubric) — the numerical (data-space) rubric the pixel-frame overlay complements
+- [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — names this verifier as a diagnostic in service of the accuracy-and-recall objective, not the deliverable itself

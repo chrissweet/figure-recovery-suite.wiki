@@ -28,6 +28,10 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 - [Report aedes-2014 eval-r3](Report-aedes-2014-eval-r3) — pass-3 per-chart scoring report for graph-data-extraction on aedes-aegypti-2014
 - [Report aedes-2014 full report](Report-aedes-2014-full-report) — adds iteration history (Pass 1 / v1→v2 / Pass 2 / v2→v3 / Pass 3) and methodology summary
 
+**Decisions**
+- [Decision: Test-Harness Principles 2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — objective is accuracy + recall of extracted data; replot-similarity is a diagnostic; GT format is irrelevant to extraction (rationalise pre-scoring or skip + flag); GT must never feed back into extraction
+- [Decision: Pixel-Frame Verification 2026-06-18](Decision-Pixel-Frame-Verification-2026-06-18) — Phase 4's check moves from side-by-side replot to per-element pixel-frame overlay on `image.png`
+
 ## Getting Started
 
 Ask your LLM to ingest key project documents:

@@ -89,3 +89,4 @@ TBD. The corpus files are derived from a published paper; check the paper's lice
 - [Extractor-graph-data-extraction](Extractor-graph-data-extraction) — first and so far only extractor evaluated on this corpus
 - [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) — pass-3 per-chart scoring report (narrower)
 - [Report-aedes-2014-full-report](Report-aedes-2014-full-report) — full report (adds Pass 1 / Pass 2 iteration history + methodology + artifact tree)
+- [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — the test-harness rules every evaluation against this corpus follows; what GT can and cannot feed back into extraction

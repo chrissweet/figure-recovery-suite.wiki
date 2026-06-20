@@ -75,3 +75,4 @@ Per the user directive: **no fixes applied**. The report's "What's next" section
 - [Corpus aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — the first real-world corpus
 - [Corpus synthetic-r4-1](Corpus-synthetic-r4-1) — the synthetic corpus whose contract-layer cleanup at r5 didn't transfer to owid
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the extractor, v4 conventions
+- [Decision Test-Harness Principles 2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — the principles this report prompted: the headline F1 = 0.048 conflated extraction quality with output-format choices; future runs rationalise pre-scoring or skip-and-flag rather than zeroing
