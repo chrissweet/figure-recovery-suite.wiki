@@ -108,3 +108,4 @@ Any extractor benchmarked here should:
 - [Corpus-aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — the first corpus, with the bugs Phase 4 caught
 - [Report-aedes-2014-full-report](Report-aedes-2014-full-report) — Part 2 summarises this workflow; Pass 3 narrates the two Phase-4-caught bugs end-to-end
 - [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — governs what this workflow's outputs are scored on (accuracy + recall) and the rules for treating GT during evaluation
+- [Analysis-Replot-Loop-Efficacy-2026-06-20](Analysis-Replot-Loop-Efficacy-2026-06-20) — assessment of how well Phase 4's current replot loop catches the extraction errors this workflow needs to surface

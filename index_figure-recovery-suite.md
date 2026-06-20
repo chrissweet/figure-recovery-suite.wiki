@@ -10,10 +10,14 @@ Catalog of all wiki pages, organized by category.
 ## Overview
 - [Home](Home_figure-recovery-suite) — Project summary and navigation
 
+## Analyses
+- [Analysis: Replot-Loop Efficacy 2026-06-20](Analysis-Replot-Loop-Efficacy-2026-06-20) — data-driven evaluation of the current replot loop (`scoring/verify_artifacts.py`) against its stated primary purpose of finding extraction errors + missed data. Headline: **0 of 72+ known marker/line-level extraction errors caught** across 5 charts (verifier marker_centroid pass rate 100 % even on charts with 18 FP / 44 missed markers). The loop catches calibration drift (structural predicates) and provides a human-eye diagnostic surface, but cannot detect over-counts (FP from real-looking glyphs), under-counts, truncated traces, or missing series. Names two new predicates (negative-space coverage check, glyph-vs-line discriminator) that would close most of the gap
+
 ## Methodology
 - [Methodology Five-Phase Workflow](Methodology-Five-Phase-Workflow) — The reference methodology for chart digitization. Five phases (image → calibrate → extract → re-plot → deliver), with the close-the-loop validation step in Phase 4 as the definition of "done." Documents what the method covers vs. its four named failure modes
 - [Scoring Rubric](Scoring-Rubric) — Greedy nearest-neighbor TP/FN/FP matching with per-axis tolerances, per-series and corpus-level Precision / Recall / F1 / Jaccard. Tolerance defaults per chart, plus widened x_tol for grouped bar charts where bars sit offset from tick centers
 - [Calibration Schema v1.0](Calibration-Schema-v1) — Schema for the `calibration.json` files every extractor emits. Leads with `plot_frame_box.offset / .size` and `pixels_per_coordinate_unit` so a downstream consumer needs no calibration math. Includes a `worked_example` block as a built-in unit test
+- [Methodology: Synthetic GT Generation](Methodology-Synthetic-GT-Generation) — How to assemble a synthetic test corpus with exact (not hand-transcribed) ground truth. Uses `ax.transData.transform()` to derive pixel↔data calibration directly from matplotlib; corpus generators are one-file-per-chart with a single stressed feature, plus a shared `_common.py` + `validate.py` round-trip harness. Synthetic-r4-1 is the reference implementation. Documents what synthetic catches (algorithm correctness) vs what it doesn't (real-world noise / convention drift / data-model ambiguities)
 
 ## Corpora
 - [Corpus aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — 8 charts from a paper on *Aedes aegypti* parity and longevity. 251 ground-truth data points across 8 charts (line plots, scatters, grouped bar charts, grayscale shape scatters, scatters with same-color fit curves). Documents known label-mismatch quirks and the three series where current extractors hit documented failure modes

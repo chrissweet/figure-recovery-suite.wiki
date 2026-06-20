@@ -100,3 +100,4 @@ Initial per-element epsilon table (to be tuned on the corpus during step 4 of th
 - [Extractor-graph-data-extraction](Extractor-graph-data-extraction) — the extractor the new approach will be evaluated against on the `image-matching-extraction` branch
 - [Scoring-Rubric](Scoring-Rubric) — the numerical (data-space) rubric the pixel-frame overlay complements
 - [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — names this verifier as a diagnostic in service of the accuracy-and-recall objective, not the deliverable itself
+- [Analysis-Replot-Loop-Efficacy-2026-06-20](Analysis-Replot-Loop-Efficacy-2026-06-20) — data-driven evaluation of how well this verifier actually delivers its stated diagnostic role; finds it catches calibration drift well but misses marker/line-level errors (0 of 72+ on examined charts), and names two new predicates that would close the gap

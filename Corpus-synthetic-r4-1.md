@@ -90,3 +90,4 @@ Synthetic GT lets us decouple two failure modes: when the extractor's number dis
 - [TDD el-94 2026-06-19](TDD-el-94-2026-06-19) — the case where synthetic chart #10 surfaced the algorithm fix and real-corpus el-94 surfaced the parameter-assumption fix
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the extractor each chart is designed to stress
 - [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — the test-harness rules; synthetic exact-GT is the training-set baseline against which the "tighten to 1 % when extractor regularly achieves &lt; 1 %" revisit trigger is measured
+- [Methodology-Synthetic-GT-Generation](Methodology-Synthetic-GT-Generation) — the canonical recipe for how this corpus was generated (and how any future synthetic corpus in this project should be built)

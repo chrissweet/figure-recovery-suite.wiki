@@ -135,3 +135,4 @@ Python 3 + `opencv-python-headless` + `numpy` + `matplotlib`. Optional `scikit-l
 - [Report-aedes-2014-full-report](Report-aedes-2014-full-report) — adds the Pass 1 → v1→v2 → Pass 2 → v2→v3 → Pass 3 iteration history
 - [Phase-4-Audit-2026-06-18](Phase-4-Audit-2026-06-18) — retrospective that flagged 5/8 charts with severity-high visual mismatches the scorer doesn't see
 - [Phase-4-Close-The-Loop-2026-06-18](Phase-4-Close-The-Loop-2026-06-18) — follow-up pass that produced `results-v2/` and the `scoring/phase4_check.py` gate
+- [Analysis-Replot-Loop-Efficacy-2026-06-20](Analysis-Replot-Loop-Efficacy-2026-06-20) — data-driven critique of this extractor's `verify_artifacts.py` replot loop. 0 of 72+ marker/line errors caught on 5 examined charts; calibration-drift catches are the real value. Motivates the design of a new feedback-loop-first extractor

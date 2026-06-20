@@ -124,3 +124,4 @@ Output JSON includes `totals` (corpus-level Precision / Recall / F1 / Jaccard + 
 - [Extractor-graph-data-extraction](Extractor-graph-data-extraction) — first extractor, headline F1 = 0.90 on this rubric
 - [Report-aedes-2014-eval-r3](Report-aedes-2014-eval-r3) — the match-tightness distribution on the 220 TP pairs validates the per-chart epsilon defaults (89.6 % within ε / 2, max 0.96)
 - [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — the principles this rubric implements: tolerance derived from GT y_range (2 % default), no GT used to enhance extraction, format rationalisation pre-scoring, unscorable charts flagged not zeroed
+- [Analysis-Replot-Loop-Efficacy-2026-06-20](Analysis-Replot-Loop-Efficacy-2026-06-20) — the rubric and the verifier predicate are complementary; this analysis evaluates what the verifier predicate catches before scoring even runs
