@@ -107,3 +107,4 @@ Both predicates are candidates for first-class implementation in a new feedback-
 - [Methodology Five-Phase Workflow](Methodology-Five-Phase-Workflow) — Phase 4 is the replot loop being assessed
 - [Report owid-r6-1 eval-r1](Report-owid-r6-1-eval-r1) — the corpus run that prompted this analysis
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the current extractor whose verifier behaviour this measures
+- [Analysis Feedback-Loop Off-Course 2026-06-21](Analysis-Feedback-Loop-Off-Course-2026-06-21) — the follow-up diagnosis explaining why the feedback-loop-extractor branch this analysis motivated went off the rails. Operated on output rows instead of v3 parameters
