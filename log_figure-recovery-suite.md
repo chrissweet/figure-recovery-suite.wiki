@@ -214,3 +214,9 @@ Chronological record of wiki activity.
 - by: Chris Sweet via claude-code
 - Created wiki structure with namespaced navigation files
 - Ready for first ingest
+
+## [2026-06-24] ingest | v4/V5 recall-step experiment
+- by: Chris Sweet via claude-code
+- Filed [[Analysis-V4-V5-Recall-Step-2026-06-24]]: forward-pass-only (v4) and cv_oracle recovery (V5) scored on all 3 corpora vs ground truth
+- Finding: cv_oracle recall-merge hurts when forward pass is decent (v4->V5 negative); helps only on fully-dropped layers. v4 alone ~= June full pipeline (confounded by model version)
+- Cross-refs to [[Analysis-Replot-Loop-Efficacy-2026-06-20]] (same verdict on the prior recall step)
