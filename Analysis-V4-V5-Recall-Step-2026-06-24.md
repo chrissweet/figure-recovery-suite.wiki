@@ -73,3 +73,21 @@ A third recall mechanism, built to test the user's "subtract what you found, loo
 **But residual-detector false positives still outweigh the gain on net F1** (aedes 0.858→0.848; synthetic misses are CURVES, which peel-points can't help, so its residual detections there are pure noise).
 
 **Verdict:** the subtract-and-recheck *concept* works — the only mechanism that moved real recall, and it validates "zero residual = complete recall" without a render. The bottleneck is now the residual detector's *precision* (grayscale noise, open-marker rings), not the peel idea. Next levers: shape/solidity-gated residual detection, and curve-peel for the synthetic curve misses — either could flip net F1 positive.
+
+## Update: v7 / v8 / v9 -- the synthesis
+
+The investigation continued past the recovery-merge question into "what actually
+helps the forward pass." Full ledger with numbers: `extractors/graph-data-extraction/VERSIONS.md`.
+
+- **v7 calibrate-first** (fresh calibration -> verify -> extract on a normalized canvas): pilot lands ≈ or below v4. Fresh-calibration variance + canvas clipping axis-adjacent points cost more than the FP removal saves. Insight: masking and calibrating are the *same detection*, so calibration is a cheap deterministic scan + reading tick numbers, not a precious reused artifact.
+- **v8 template-matching markers** (WPD's primary tool, auto-seeded): isolated win el-94 27C fused squares **25/25** (blob 9, MLLM 15), but the corpus arm only TIES v4 on color-separable markers and FAILS on grayscale (aedes F1 0.594), because black markers and black dotted/dashed curve-dots share intensity -> curve-dots match as markers. A shape/context problem no local detector solves.
+- **v9 armed forward pass** (MLLM + the [pitfalls field guide](Methodology-Five-Phase-Workflow) `references/pitfalls-and-recipes.md` + `cv_oracle.cli` tools): on the pitfall-heavy chart it WINS -- **el-94 0.818 -> 0.856** (cli template recovered 27C 15->25; the MLLM *reasoned* about dotted-curve dots instead of extracting them), nearly matching the full v3 pipeline in one armed pass. Neutral on clean charts.
+
+**Overall conclusion:** no post-hoc recovery step beats the forward pass when it is
+already decent (re-plot->compare, reconcile-merge, gated, peel-merge all import
+false positives or stay neutral). The payoff of the CV work was not a better
+extractor but the **field guide + deterministic tools that arm the MLLM** -- which
+plays to its semantic judgment on the one hard case (dotted-curve-vs-marker) that
+defeats every deterministic method. The GT-free `cv_oracle.gate` remains the most
+useful standalone artifact: a pixel-confirmed, ground-truth-free recall report for
+targeting fine-tuning.
