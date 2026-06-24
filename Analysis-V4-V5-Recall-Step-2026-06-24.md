@@ -54,3 +54,22 @@ A second V5 variant (`recover_chart(..., gated=True)`) recovers ONLY the layer b
 **V5g lands exactly at v4 on every corpus.** Gating removes the false-positive harm but yields no gain: the gate-flagged "missing point layers" turn out to be **typing disagreements** (metadata declares `marker_shape`; GT types the series as `Line Graph`; the forward pass emitted lines correctly), so recovered points fall into empty GT scatter layers and neither score nor penalize. This is a refinement of the gate finding: a gate FAIL is not always a real recall gap — some are metadata-vs-GT type mismatches.
 
 **Final verdict: a post-extraction recall step does not beat the forward pass on this corpus.** Dumb recovery hurts (imports FP); gated recovery is neutral (=v4). Same verdict [re-plot->compare](Analysis-Replot-Loop-Efficacy-2026-06-20) earned. The leverage is in the forward pass itself; cv_oracle's value is as a GT-free *reporting* gate (`cv_oracle/gate.py`), not an auto-merge.
+
+## Update: v6 = calibrate-first canvas + peel-loop (the subtractive close-the-loop)
+
+A third recall mechanism, built to test the user's "subtract what you found, look at what's left" idea. `cv_oracle/prepare_canvas.py` whites out everything outside the plot frame + the legend box (deterministic, from calibration `detection_internals`); `cv_oracle/peel.py` erases the forward pass's markers from that canvas and detects the residual -- residual ink = misses. GT-free, no matplotlib render.
+
+    re-plot  :  source ≈ render(extraction)   → needs faithful render ✗ (matplotlib)
+    peel     :  source − extraction ≈ empty   → needs faithful ERASE  ✓ (deterministic)
+
+| Corpus | v4 (FP) | v6 peel (FP) | recall v4 → v6 |
+|---|---|---|---|
+| aedes | 0.858 (27) | 0.848 (56) | **0.800 → 0.837 (+15 true points)** |
+| synthetic | 0.819 (10) | 0.799 (33) | 0.707 → 0.707 |
+| owid | 0.775 (0) | 0.775 (0) | 0.633 → 0.633 |
+
+**Peel is the first recall step to recover REAL points** (the el-94 fused 27 °C squares — invisible to the layer-presence gate because the points layer is present-but-*undercounted*). The completeness property holds: synthetic-01 (v4 already complete) yields **zero residual**, and `prepare_canvas` removes the legend false-positives V5 imported.
+
+**But residual-detector false positives still outweigh the gain on net F1** (aedes 0.858→0.848; synthetic misses are CURVES, which peel-points can't help, so its residual detections there are pure noise).
+
+**Verdict:** the subtract-and-recheck *concept* works — the only mechanism that moved real recall, and it validates "zero residual = complete recall" without a render. The bottleneck is now the residual detector's *precision* (grayscale noise, open-marker rings), not the peel idea. Next levers: shape/solidity-gated residual detection, and curve-peel for the synthetic curve misses — either could flip net F1 positive.
