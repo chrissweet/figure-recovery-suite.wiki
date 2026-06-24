@@ -40,3 +40,17 @@ Raw scores and run metadata: `extractors/graph-data-extraction/results-v4/` and 
 - The aedes V5 false-positive blowup is specifically the grayscale point detector, a weakness of the current recovery heuristic, not proof that no recall step can help.
 - 05-stacked-bar and 07-dual-y-axes hit calibration-schema edge cases in `recover.py` and fell back to v4=V5.
 - Reported over 26 of 28 charts; the 2 excluded owid charts lack `chart_metadata.json`.
+
+## Update: smarter gated V5 (same day)
+
+A second V5 variant (`recover_chart(..., gated=True)`) recovers ONLY the layer buckets the GT-free gate flags as declared-but-dropped, leaving already-populated layers untouched. (Also fixed a lossy rewrite that had been dropping v4's `y_lo`/`y_hi` error-bar columns.)
+
+| Corpus | v4 F1 (FP) | V5 dumb (FP) | V5g gated (FP) |
+|---|---|---|---|
+| aedes | 0.858 (27) | 0.749 (167) | 0.858 (27) |
+| synthetic | 0.819 (10) | 0.811 (19) | 0.819 (10) |
+| owid | 0.775 (0) | 0.775 (0) | 0.775 (0) |
+
+**V5g lands exactly at v4 on every corpus.** Gating removes the false-positive harm but yields no gain: the gate-flagged "missing point layers" turn out to be **typing disagreements** (metadata declares `marker_shape`; GT types the series as `Line Graph`; the forward pass emitted lines correctly), so recovered points fall into empty GT scatter layers and neither score nor penalize. This is a refinement of the gate finding: a gate FAIL is not always a real recall gap — some are metadata-vs-GT type mismatches.
+
+**Final verdict: a post-extraction recall step does not beat the forward pass on this corpus.** Dumb recovery hurts (imports FP); gated recovery is neutral (=v4). Same verdict [re-plot->compare](Analysis-Replot-Loop-Efficacy-2026-06-20) earned. The leverage is in the forward pass itself; cv_oracle's value is as a GT-free *reporting* gate (`cv_oracle/gate.py`), not an auto-merge.
