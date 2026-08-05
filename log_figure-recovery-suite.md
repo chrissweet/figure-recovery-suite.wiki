@@ -220,3 +220,10 @@ Chronological record of wiki activity.
 - Filed [[Analysis-V4-V5-Recall-Step-2026-06-24]]: forward-pass-only (v4) and cv_oracle recovery (V5) scored on all 3 corpora vs ground truth
 - Finding: cv_oracle recall-merge hurts when forward pass is decent (v4->V5 negative); helps only on fully-dropped layers. v4 alone ~= June full pipeline (confounded by model version)
 - Cross-refs to [[Analysis-Replot-Loop-Efficacy-2026-06-20]] (same verdict on the prior recall step)
+
+## [2026-08-05] ingest | graph-type characterization + per-type metrics
+- by: Chris Sweet via claude-code
+- Filed [[Analysis-Graph-Type-Characterization-2026-08-05]]: 6 free-rein extraction probes (one per graph type), trajectory-mined, scored with type-appropriate metrics
+- Findings: (1) LLM builds a per-graph detection tool every time, refined via zoom; (2) zoom = surgical local-ambiguity resolution (0 on clean bars/log, 9 crops on dense bubbles); (3) the useful metric is type-dependent — under it a single pass scores 0.83-1.0 on 5 of 6 types; (4) the biggest scatter-recall "gap" (owid dense-bubble, 97) is largely a metric artifact (count 1.10, density r=0.93)
+- Method reframe: breadth-first characterization over depth-first single-chart optimization; largest benchmark lever is a per-type metric, not a better extractor
+- Cross-refs [[Analysis-V4-V5-Recall-Step-2026-06-24]] (reframes the recall gap), [[Scoring-Rubric]] (argued type-insufficient), [[Corpus-owid-r6-1]]
