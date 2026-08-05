@@ -227,3 +227,11 @@ Chronological record of wiki activity.
 - Findings: (1) LLM builds a per-graph detection tool every time, refined via zoom; (2) zoom = surgical local-ambiguity resolution (0 on clean bars/log, 9 crops on dense bubbles); (3) the useful metric is type-dependent — under it a single pass scores 0.83-1.0 on 5 of 6 types; (4) the biggest scatter-recall "gap" (owid dense-bubble, 97) is largely a metric artifact (count 1.10, density r=0.93)
 - Method reframe: breadth-first characterization over depth-first single-chart optimization; largest benchmark lever is a per-type metric, not a better extractor
 - Cross-refs [[Analysis-V4-V5-Recall-Step-2026-06-24]] (reframes the recall gap), [[Scoring-Rubric]] (argued type-insufficient), [[Corpus-owid-r6-1]]
+
+## [2026-08-05] experiment | free-rein vs structured extraction, full corpus
+- by: Chris Sweet via claude-code
+- Filed [[Experiment-Free-Rein-vs-Structured-2026-08-05]]: 3 arms (v4 / free-rein / reined) scored on all 28 charts via per-type metric + automated matching layer
+- Results: free-rein (current model, unconstrained) beats v4 prescribed recipe (mean 0.940 vs 0.891, +0.05, 8 wins 0 losses); reined ~= free-rein (0.911 vs 0.925, wash)
+- Findings: determining graph type does NOT improve extraction (extractor self-determines type); type-determination's value is routing the per-type metric (dense 0.58 position vs 0.91 density) + catching dropped components (error bars 0->30/30). Open gap = a robust automated matching layer.
+- Artifacts: cv_oracle/chart_area.py, scoring/per_type_score.py, matched-scorer prototype
+- Cross-refs [[Analysis-Graph-Type-Characterization-2026-08-05]], [[Scoring-Rubric]]
