@@ -235,3 +235,14 @@ Chronological record of wiki activity.
 - Findings: determining graph type does NOT improve extraction (extractor self-determines type); type-determination's value is routing the per-type metric (dense 0.58 position vs 0.91 density) + catching dropped components (error bars 0->30/30). Open gap = a robust automated matching layer.
 - Artifacts: cv_oracle/chart_area.py, scoring/per_type_score.py, matched-scorer prototype
 - Cross-refs [[Analysis-Graph-Type-Characterization-2026-08-05]], [[Scoring-Rubric]]
+
+## [2026-08-06] experiment | free-rein transcript review, 4 charts
+- by: Chris Sweet via claude-code
+- Filed [[Experiment-Free-Rein-Transcript-Review-2026-08-06]]: one free-rein pass on 4 charts spanning the failure modes, scored with per_type_score.py, transcripts mined for the improvement lever
+- Scores (per_type_score.py, real output): el-94 grayscale combo position F1 0.93 (aedes); life-exp-vs-gdp dense bubble density corr 0.94 (owid); annual-co2 multi-line curve F1 0.34 (owid); 03-grouped-bar bar-value F1 1.00 (synthetic)
+- Finding: free-rein is not a monolith — every run executes the same 6-step skeleton and fails in the same 4 contaminant classes (legend leak, in-plot colored labels, antialiased color collision, threshold-vs-fill), rediscovered from scratch (el-94: 52 scripts). That is the lever.
+- 2 of 4 scores are measurement artifacts: annual-co2 0.34 = 289 TP / 0 FP against an overlay-verified trace (matching-layer failure + 21% real early-segment drop); grouped-bar error-bar recovery is unscorable (GT has no error columns) — qualifies the 2026-08-05 "error bars are where structure-arming adds data" claim
+- Improvement architecture (3 levers): harden matcher/GT first, then seed calibration+contaminant-removal as optional cv_oracle tools, then a targeted coverage-critic second pass
+- Honest caveat: GT count leaked to the 2 owid runs via n_gt_rows (staging strip missed it); did not inflate (both under-shot the known count) but is a bug to fix before a clean re-run
+- Evidence: overlays, trajectories, data.csv, scores.json in assets/freerein-transcript-2026-08-06/
+- Cross-refs [[Experiment-Free-Rein-vs-Structured-2026-08-05]], [[Analysis-Graph-Type-Characterization-2026-08-05]], [[Scoring-Rubric]]
