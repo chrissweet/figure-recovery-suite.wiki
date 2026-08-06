@@ -127,3 +127,4 @@ essentially closes.
 - [Analysis: V4/V5 Recall Step 2026-06-24](Analysis-V4-V5-Recall-Step-2026-06-24) — prior recall-metric work; this analysis reframes the recall "gap" as partly a metric artifact
 - [Corpus owid-r6-1](Corpus-owid-r6-1) — home of the dense-bubble and multi-line charts that drove Findings 3–4
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the skill whose forward pass these probes exercised
+- [Experiment: Free-Rein Transcript Review 2026-08-06](Experiment-Free-Rein-Transcript-Review-2026-08-06) — confirms and extends the "per-graph tool + surgical zoom" finding into a full 6-step skeleton plus a fixed set of 4 contaminant classes rediscovered every run (the improvement lever)

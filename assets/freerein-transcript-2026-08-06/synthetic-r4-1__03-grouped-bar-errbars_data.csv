@@ -1,0 +1,16 @@
+layer_idx,layer_type,series,x,y,y_lo,y_hi
+0,Bar Chart,Baseline,-0.25,41.822,39.027,44.617
+0,Bar Chart,Baseline,0.75,44.617,41.822,47.723
+0,Bar Chart,Baseline,1.75,48.654,45.549,52.07
+0,Bar Chart,Baseline,2.75,50.828,47.412,54.244
+0,Bar Chart,Baseline,3.75,53.623,49.896,57.66
+1,Bar Chart,Tuned,0.0,57.66,53.623,61.387
+1,Bar Chart,Tuned,1.0,62.629,58.282,66.667
+1,Bar Chart,Tuned,2.0,66.667,62.008,71.014
+1,Bar Chart,Tuned,3.0,69.772,64.803,74.12
+1,Bar Chart,Tuned,4.0,73.809,68.53,78.468
+2,Bar Chart,Tuned+JIT,0.25,70.704,65.424,75.052
+2,Bar Chart,Tuned+JIT,1.25,77.847,72.257,82.194
+2,Bar Chart,Tuned+JIT,2.25,81.573,75.983,86.542
+2,Bar Chart,Tuned+JIT,3.25,84.679,78.778,89.958
+2,Bar Chart,Tuned+JIT,4.25,88.716,82.505,93.996

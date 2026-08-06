@@ -1,0 +1,66 @@
+{
+ "aedes-aegypti-2014/el-94": {
+  "chart": "el-94",
+  "chart_type": "combo",
+  "metrics": {
+   "position": {
+    "F1": 0.9296,
+    "R": 0.88,
+    "P": 0.9851
+   },
+   "density": {
+    "count_ratio": 2.91,
+    "density_corr": 0.75,
+    "ext_n": 218,
+    "gt_n": 75
+   }
+  },
+  "primary": "position"
+ },
+ "owid-r6-1/life-expectancy-vs-gdp-per-capita": {
+  "chart": "life-expectancy-vs-gdp-per-capita",
+  "chart_type": "scatter, log x, marker size by population",
+  "metrics": {
+   "position": {
+    "F1": 0.7879,
+    "R": 0.7091,
+    "P": 0.8864
+   },
+   "density": {
+    "count_ratio": 0.8,
+    "density_corr": 0.94,
+    "ext_n": 132,
+    "gt_n": 165
+   }
+  },
+  "primary": "density"
+ },
+ "owid-r6-1/annual-co2-emissions-per-country": {
+  "chart": "annual-co2-emissions-per-country",
+  "chart_type": "multi-series line, time series, large dynamic range",
+  "metrics": {
+   "curve_fidelity": {
+    "F1": 0.3436,
+    "R": 0.2075,
+    "P": 1.0
+   }
+  },
+  "primary": "curve_fidelity"
+ },
+ "synthetic-r4-1/03-grouped-bar-errbars": {
+  "chart": "03-grouped-bar-errbars",
+  "chart_type": "grouped_bar",
+  "metrics": {
+   "bar_value": {
+    "F1": 1.0,
+    "R": 1.0,
+    "P": 1.0
+   },
+   "errbar_completeness": {
+    "gt_errbars": 0,
+    "extracted": 0
+   }
+  },
+  "primary": "bar_value"
+ }
+}

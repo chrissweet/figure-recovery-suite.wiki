@@ -1,0 +1,219 @@
+layer_idx,layer_type,series,x,y
+0,Scatter Plot,24 °C,8.69,0.9559
+0,Scatter Plot,24 °C,9.69,0.9567
+0,Scatter Plot,24 °C,10.68,0.9586
+0,Scatter Plot,24 °C,11.72,0.9621
+0,Scatter Plot,24 °C,12.71,0.9633
+0,Scatter Plot,24 °C,13.7,0.965
+0,Scatter Plot,24 °C,14.7,0.9671
+0,Scatter Plot,24 °C,15.68,0.9676
+0,Scatter Plot,24 °C,16.7,0.9679
+0,Scatter Plot,24 °C,17.69,0.968
+0,Scatter Plot,24 °C,18.68,0.9683
+0,Scatter Plot,24 °C,19.72,0.9687
+0,Scatter Plot,24 °C,20.68,0.9687
+0,Scatter Plot,24 °C,21.7,0.9689
+0,Scatter Plot,24 °C,22.69,0.969
+0,Scatter Plot,24 °C,23.66,0.9693
+0,Scatter Plot,24 °C,24.67,0.9696
+0,Scatter Plot,24 °C,25.69,0.9697
+0,Scatter Plot,24 °C,26.67,0.9706
+0,Scatter Plot,24 °C,27.68,0.9709
+0,Scatter Plot,24 °C,28.71,0.9722
+0,Scatter Plot,24 °C,29.74,0.9723
+0,Scatter Plot,24 °C,30.7,0.9725
+0,Scatter Plot,24 °C,31.72,0.9726
+0,Scatter Plot,24 °C,32.67,0.9728
+0,Scatter Plot,24 °C,33.69,0.9729
+0,Scatter Plot,24 °C,34.69,0.9729
+0,Scatter Plot,24 °C,35.7,0.9731
+0,Scatter Plot,24 °C,36.69,0.9731
+1,Scatter Plot,27 °C,14.0,0.9699
+1,Scatter Plot,27 °C,15.0,0.9707
+1,Scatter Plot,27 °C,16.0,0.9718
+1,Scatter Plot,27 °C,17.0,0.9722
+1,Scatter Plot,27 °C,18.0,0.9723
+1,Scatter Plot,27 °C,19.0,0.9724
+1,Scatter Plot,27 °C,20.0,0.9716
+1,Scatter Plot,27 °C,21.0,0.9718
+1,Scatter Plot,27 °C,22.0,0.9722
+1,Scatter Plot,27 °C,23.0,0.9725
+1,Scatter Plot,27 °C,24.0,0.9725
+1,Scatter Plot,27 °C,25.0,0.9726
+1,Scatter Plot,27 °C,26.0,0.9727
+1,Scatter Plot,27 °C,27.0,0.9728
+1,Scatter Plot,27 °C,28.0,0.9728
+1,Scatter Plot,27 °C,29.0,0.973
+1,Scatter Plot,27 °C,30.0,0.9732
+1,Scatter Plot,27 °C,31.0,0.9732
+1,Scatter Plot,27 °C,32.0,0.9732
+1,Scatter Plot,27 °C,33.0,0.9735
+1,Scatter Plot,27 °C,34.0,0.9738
+1,Scatter Plot,27 °C,35.0,0.9738
+1,Scatter Plot,27 °C,36.0,0.9739
+1,Scatter Plot,27 °C,37.0,0.9741
+1,Scatter Plot,27 °C,38.0,0.9742
+2,Scatter Plot,30 °C,18.9,0.9639
+2,Scatter Plot,30 °C,19.92,0.964
+2,Scatter Plot,30 °C,20.88,0.9645
+2,Scatter Plot,30 °C,21.9,0.9649
+2,Scatter Plot,30 °C,22.92,0.9654
+2,Scatter Plot,30 °C,23.94,0.9668
+2,Scatter Plot,30 °C,24.9,0.9675
+2,Scatter Plot,30 °C,25.92,0.9683
+2,Scatter Plot,30 °C,26.88,0.9692
+2,Scatter Plot,30 °C,27.9,0.9695
+2,Scatter Plot,30 °C,28.8,0.9714
+2,Scatter Plot,30 °C,30.84,0.9731
+2,Scatter Plot,30 °C,31.8,0.9732
+3,Line Graph,p curve for 24°C,1.0,0.9407
+3,Line Graph,p curve for 24°C,2.0,0.9435
+3,Line Graph,p curve for 24°C,3.0,0.9461
+3,Line Graph,p curve for 24°C,4.0,0.9484
+3,Line Graph,p curve for 24°C,5.0,0.9507
+3,Line Graph,p curve for 24°C,6.0,0.9527
+3,Line Graph,p curve for 24°C,7.0,0.9546
+3,Line Graph,p curve for 24°C,8.0,0.9563
+3,Line Graph,p curve for 24°C,9.0,0.9579
+3,Line Graph,p curve for 24°C,10.0,0.9594
+3,Line Graph,p curve for 24°C,11.0,0.9608
+3,Line Graph,p curve for 24°C,12.0,0.962
+3,Line Graph,p curve for 24°C,13.0,0.9632
+3,Line Graph,p curve for 24°C,14.0,0.9643
+3,Line Graph,p curve for 24°C,15.0,0.9653
+3,Line Graph,p curve for 24°C,16.0,0.9662
+3,Line Graph,p curve for 24°C,17.0,0.9671
+3,Line Graph,p curve for 24°C,18.0,0.9678
+3,Line Graph,p curve for 24°C,19.0,0.9686
+3,Line Graph,p curve for 24°C,20.0,0.9692
+3,Line Graph,p curve for 24°C,21.0,0.9699
+3,Line Graph,p curve for 24°C,22.0,0.9704
+3,Line Graph,p curve for 24°C,23.0,0.9709
+3,Line Graph,p curve for 24°C,24.0,0.9714
+3,Line Graph,p curve for 24°C,25.0,0.9719
+3,Line Graph,p curve for 24°C,26.0,0.9723
+3,Line Graph,p curve for 24°C,27.0,0.9727
+3,Line Graph,p curve for 24°C,28.0,0.973
+3,Line Graph,p curve for 24°C,29.0,0.9734
+3,Line Graph,p curve for 24°C,30.0,0.9737
+3,Line Graph,p curve for 24°C,31.0,0.9739
+3,Line Graph,p curve for 24°C,32.0,0.9742
+3,Line Graph,p curve for 24°C,33.0,0.9744
+3,Line Graph,p curve for 24°C,34.0,0.9747
+3,Line Graph,p curve for 24°C,35.0,0.9749
+3,Line Graph,p curve for 24°C,36.0,0.975
+3,Line Graph,p curve for 24°C,37.0,0.9752
+3,Line Graph,p curve for 24°C,38.0,0.9754
+3,Line Graph,p curve for 24°C,39.0,0.9755
+3,Line Graph,p curve for 24°C,40.0,0.9757
+3,Line Graph,p curve for 24°C,41.0,0.9758
+3,Line Graph,p curve for 24°C,42.0,0.9759
+3,Line Graph,p curve for 24°C,43.0,0.976
+3,Line Graph,p curve for 24°C,44.0,0.9761
+3,Line Graph,p curve for 24°C,45.0,0.9762
+3,Line Graph,p curve for 24°C,46.0,0.9763
+3,Line Graph,p curve for 24°C,47.0,0.9764
+3,Line Graph,p curve for 24°C,48.0,0.9764
+3,Line Graph,p curve for 24°C,49.0,0.9765
+3,Line Graph,p curve for 24°C,50.0,0.9766
+3,Line Graph,p curve for 24°C,51.0,0.9766
+4,Line Graph,p curve for 27°C,1.0,0.9613
+4,Line Graph,p curve for 27°C,2.0,0.9637
+4,Line Graph,p curve for 27°C,3.0,0.9651
+4,Line Graph,p curve for 27°C,4.0,0.9664
+4,Line Graph,p curve for 27°C,5.0,0.9671
+4,Line Graph,p curve for 27°C,6.0,0.9678
+4,Line Graph,p curve for 27°C,7.0,0.9684
+4,Line Graph,p curve for 27°C,8.0,0.9689
+4,Line Graph,p curve for 27°C,9.0,0.9693
+4,Line Graph,p curve for 27°C,10.0,0.9697
+4,Line Graph,p curve for 27°C,11.0,0.97
+4,Line Graph,p curve for 27°C,12.0,0.9704
+4,Line Graph,p curve for 27°C,13.0,0.9706
+4,Line Graph,p curve for 27°C,14.0,0.9709
+4,Line Graph,p curve for 27°C,15.0,0.9712
+4,Line Graph,p curve for 27°C,16.0,0.9713
+4,Line Graph,p curve for 27°C,17.0,0.9717
+4,Line Graph,p curve for 27°C,18.0,0.9718
+4,Line Graph,p curve for 27°C,19.0,0.9719
+4,Line Graph,p curve for 27°C,20.0,0.9724
+4,Line Graph,p curve for 27°C,21.0,0.9725
+4,Line Graph,p curve for 27°C,22.0,0.9726
+4,Line Graph,p curve for 27°C,23.0,0.9729
+4,Line Graph,p curve for 27°C,24.0,0.9729
+4,Line Graph,p curve for 27°C,25.0,0.9731
+4,Line Graph,p curve for 27°C,26.0,0.9732
+4,Line Graph,p curve for 27°C,27.0,0.9736
+4,Line Graph,p curve for 27°C,28.0,0.9735
+4,Line Graph,p curve for 27°C,29.0,0.9737
+4,Line Graph,p curve for 27°C,30.0,0.974
+4,Line Graph,p curve for 27°C,31.0,0.974
+4,Line Graph,p curve for 27°C,32.0,0.974
+4,Line Graph,p curve for 27°C,33.0,0.9741
+4,Line Graph,p curve for 27°C,34.0,0.9745
+4,Line Graph,p curve for 27°C,35.0,0.9746
+4,Line Graph,p curve for 27°C,36.0,0.9746
+4,Line Graph,p curve for 27°C,37.0,0.975
+4,Line Graph,p curve for 27°C,38.0,0.9749
+4,Line Graph,p curve for 27°C,39.0,0.9746
+4,Line Graph,p curve for 27°C,40.0,0.9748
+4,Line Graph,p curve for 27°C,41.0,0.9749
+4,Line Graph,p curve for 27°C,42.0,0.975
+4,Line Graph,p curve for 27°C,43.0,0.9751
+4,Line Graph,p curve for 27°C,44.0,0.9752
+4,Line Graph,p curve for 27°C,45.0,0.9752
+4,Line Graph,p curve for 27°C,46.0,0.9753
+4,Line Graph,p curve for 27°C,47.0,0.9754
+4,Line Graph,p curve for 27°C,48.0,0.9755
+4,Line Graph,p curve for 27°C,49.0,0.9756
+4,Line Graph,p curve for 27°C,50.0,0.9756
+4,Line Graph,p curve for 27°C,51.0,0.9757
+5,Line Graph,p curve for 30°C,3.0,0.9342
+5,Line Graph,p curve for 30°C,4.0,0.9372
+5,Line Graph,p curve for 30°C,5.0,0.94
+5,Line Graph,p curve for 30°C,6.0,0.9427
+5,Line Graph,p curve for 30°C,7.0,0.9452
+5,Line Graph,p curve for 30°C,8.0,0.9475
+5,Line Graph,p curve for 30°C,9.0,0.9497
+5,Line Graph,p curve for 30°C,10.0,0.9517
+5,Line Graph,p curve for 30°C,11.0,0.9536
+5,Line Graph,p curve for 30°C,12.0,0.9553
+5,Line Graph,p curve for 30°C,13.0,0.957
+5,Line Graph,p curve for 30°C,14.0,0.9585
+5,Line Graph,p curve for 30°C,15.0,0.96
+5,Line Graph,p curve for 30°C,16.0,0.9613
+5,Line Graph,p curve for 30°C,17.0,0.9626
+5,Line Graph,p curve for 30°C,18.0,0.9638
+5,Line Graph,p curve for 30°C,19.0,0.9649
+5,Line Graph,p curve for 30°C,20.0,0.9659
+5,Line Graph,p curve for 30°C,21.0,0.9669
+5,Line Graph,p curve for 30°C,22.0,0.9678
+5,Line Graph,p curve for 30°C,23.0,0.9686
+5,Line Graph,p curve for 30°C,24.0,0.9694
+5,Line Graph,p curve for 30°C,25.0,0.9702
+5,Line Graph,p curve for 30°C,26.0,0.9709
+5,Line Graph,p curve for 30°C,27.0,0.9715
+5,Line Graph,p curve for 30°C,28.0,0.9721
+5,Line Graph,p curve for 30°C,29.0,0.9727
+5,Line Graph,p curve for 30°C,30.0,0.9732
+5,Line Graph,p curve for 30°C,31.0,0.9737
+5,Line Graph,p curve for 30°C,32.0,0.9742
+5,Line Graph,p curve for 30°C,33.0,0.9746
+5,Line Graph,p curve for 30°C,34.0,0.975
+5,Line Graph,p curve for 30°C,35.0,0.9754
+5,Line Graph,p curve for 30°C,36.0,0.9757
+5,Line Graph,p curve for 30°C,37.0,0.9761
+5,Line Graph,p curve for 30°C,38.0,0.9764
+5,Line Graph,p curve for 30°C,39.0,0.9767
+5,Line Graph,p curve for 30°C,40.0,0.9769
+5,Line Graph,p curve for 30°C,41.0,0.9772
+5,Line Graph,p curve for 30°C,42.0,0.9774
+5,Line Graph,p curve for 30°C,43.0,0.9776
+5,Line Graph,p curve for 30°C,44.0,0.9778
+5,Line Graph,p curve for 30°C,45.0,0.978
+5,Line Graph,p curve for 30°C,46.0,0.9782
+5,Line Graph,p curve for 30°C,47.0,0.9784
+5,Line Graph,p curve for 30°C,48.0,0.9785
+5,Line Graph,p curve for 30°C,49.0,0.9787
+5,Line Graph,p curve for 30°C,50.0,0.9788
+5,Line Graph,p curve for 30°C,51.0,0.979

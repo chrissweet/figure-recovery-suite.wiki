@@ -64,3 +64,4 @@ See [Report-owid-r6-1-eval-r1](Report-owid-r6-1-eval-r1) for the full evaluation
 - [Report owid-r6-1 eval-r1](Report-owid-r6-1-eval-r1) — the first-pass evaluation, no patches
 - [Report eval-r5](Report-eval-r5) — predecessor report that named the second-corpus follow-up as next leverage point
 - [Decision-Test-Harness-Principles-2026-06-20](Decision-Test-Harness-Principles-2026-06-20) — the test-harness rules; the r1 mis-reading of this corpus's F1 = 0.048 is what prompted them
+- [Experiment-Free-Rein-Transcript-Review-2026-08-06](Experiment-Free-Rein-Transcript-Review-2026-08-06) — free-rein transcript review; this corpus's annual-co2 (multi-line) and life-expectancy-vs-gdp (dense bubble) drove both measurement-artifact findings (curve-metric out-of-range FN; the 21% early-segment drop)

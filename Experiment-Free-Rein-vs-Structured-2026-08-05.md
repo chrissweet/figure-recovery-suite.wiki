@@ -92,3 +92,4 @@ be trusted without hand-normalization.
 - [Scoring Rubric](Scoring-Rubric) — the uniform TP/FN rubric this experiment shows is type-insufficient and needs the matching layer
 - [Analysis: V4/V5 Recall Step 2026-06-24](Analysis-V4-V5-Recall-Step-2026-06-24) — the v4 forward pass this experiment benchmarks against
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the skill whose prescribed recipe (v4) free-rein outperforms
+- [Experiment: Free-Rein Transcript Review 2026-08-06](Experiment-Free-Rein-Transcript-Review-2026-08-06) — drills into this result's transcripts on 4 charts; reproduces the "matching layer is the open gap" concretely (annual-co2 289 TP / 0 FP against a verified trace) and qualifies the error-bar-recovery claim (the GT has no error columns, so 0→30/30 is currently unverifiable)

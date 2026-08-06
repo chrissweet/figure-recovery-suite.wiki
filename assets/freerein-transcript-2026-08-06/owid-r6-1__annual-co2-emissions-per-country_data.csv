@@ -1,0 +1,895 @@
+layer_idx,layer_type,series,x,y
+0,Line Graph,Brazil,1936,0.0
+0,Line Graph,Brazil,1937,0.0
+0,Line Graph,Brazil,1938,0.0
+0,Line Graph,Brazil,1939,0.0
+0,Line Graph,Brazil,1940,0.0
+0,Line Graph,Brazil,1944,0.0
+0,Line Graph,Brazil,1945,0.0
+0,Line Graph,Brazil,1954,16963800.0
+0,Line Graph,Brazil,1955,16963800.0
+0,Line Graph,Brazil,1959,44894000.0
+0,Line Graph,Brazil,1960,44894000.0
+0,Line Graph,Brazil,1961,44894000.0
+0,Line Graph,Brazil,1962,44894000.0
+0,Line Graph,Brazil,1963,44894000.0
+0,Line Graph,Brazil,1964,44894000.0
+0,Line Graph,Brazil,1965,44894000.0
+0,Line Graph,Brazil,1967,72824200.0
+0,Line Graph,Brazil,1968,72824200.0
+0,Line Graph,Brazil,1969,72824200.0
+0,Line Graph,Brazil,1971,100754400.0
+0,Line Graph,Brazil,1972,100754400.0
+0,Line Graph,Brazil,1973,128684600.0
+0,Line Graph,Brazil,1974,128684600.0
+0,Line Graph,Brazil,1976,156614800.0
+0,Line Graph,Brazil,1977,156614800.0
+0,Line Graph,Brazil,1978,170579900.0
+0,Line Graph,Brazil,1979,184545000.0
+0,Line Graph,Brazil,1980,184545000.0
+0,Line Graph,Brazil,1981,156614800.0
+0,Line Graph,Brazil,1982,156614800.0
+0,Line Graph,Brazil,1983,156614800.0
+0,Line Graph,Brazil,1984,156614800.0
+0,Line Graph,Brazil,1985,184545000.0
+0,Line Graph,Brazil,1986,184545000.0
+0,Line Graph,Brazil,1988,212475200.0
+0,Line Graph,Brazil,1989,212475200.0
+0,Line Graph,Brazil,1990,212475200.0
+0,Line Graph,Brazil,1991,212475200.0
+0,Line Graph,Brazil,1992,240405400.0
+0,Line Graph,Brazil,1993,240405400.0
+0,Line Graph,Brazil,1994,240405400.0
+0,Line Graph,Brazil,1995,268335600.0
+0,Line Graph,Brazil,1996,296265800.0
+0,Line Graph,Brazil,1997,296265800.0
+0,Line Graph,Brazil,1998,324196000.0
+0,Line Graph,Brazil,1999,324196000.0
+0,Line Graph,Brazil,2000,324196000.0
+0,Line Graph,Brazil,2003,352126200.0
+0,Line Graph,Brazil,2004,352126200.0
+0,Line Graph,Brazil,2005,352126200.0
+0,Line Graph,Brazil,2010,435916800.0
+0,Line Graph,Brazil,2013,519707400.0
+0,Line Graph,Brazil,2014,547637600.0
+0,Line Graph,Brazil,2015,519707400.0
+0,Line Graph,Brazil,2016,491777200.0
+0,Line Graph,Brazil,2017,491777200.0
+0,Line Graph,Brazil,2018,463847000.0
+0,Line Graph,Brazil,2019,463847000.0
+0,Line Graph,Brazil,2020,449881900.0
+0,Line Graph,Brazil,2021,491777200.0
+0,Line Graph,Brazil,2022,463847000.0
+0,Line Graph,China,1940,100754400.0
+0,Line Graph,China,1941,100754400.0
+0,Line Graph,China,1942,100754400.0
+0,Line Graph,China,1943,100754400.0
+0,Line Graph,China,1944,100754400.0
+0,Line Graph,China,1952,128684600.0
+0,Line Graph,China,1953,128684600.0
+0,Line Graph,China,1954,156614800.0
+0,Line Graph,China,1955,184545000.0
+0,Line Graph,China,1956,212475200.0
+0,Line Graph,China,1957,290025498.7
+0,Line Graph,China,1958,554620150.0
+0,Line Graph,China,1959,733748020.0
+0,Line Graph,China,1960,736706283.1
+0,Line Graph,China,1961,575567800.0
+0,Line Graph,China,1962,491184619.0
+0,Line Graph,China,1964,463847000.0
+0,Line Graph,China,1965,491777200.0
+0,Line Graph,China,1966,512825166.6
+0,Line Graph,China,1967,463847000.0
+0,Line Graph,China,1968,519114819.0
+0,Line Graph,China,1969,701687038.5
+0,Line Graph,China,1970,812788881.7
+0,Line Graph,China,1971,896765100.0
+0,Line Graph,China,1972,966590600.0
+0,Line Graph,China,1973,994520800.0
+0,Line Graph,China,1974,1043398650.0
+0,Line Graph,China,1975,1162091639.8
+0,Line Graph,China,1976,1246726300.1
+0,Line Graph,China,1977,1358150805.1
+0,Line Graph,China,1978,1476316750.0
+0,Line Graph,China,1979,1511229500.0
+0,Line Graph,China,1980,1497264400.0
+0,Line Graph,China,1981,1490281850.0
+0,Line Graph,China,1982,1608985200.0
+0,Line Graph,China,1983,1727974484.8
+0,Line Graph,China,1984,1860032235.9
+0,Line Graph,China,1985,2013601863.5
+0,Line Graph,China,1986,2146631189.8
+0,Line Graph,China,1987,2285716101.7
+0,Line Graph,China,1988,2418961000.0
+0,Line Graph,China,1989,2474821400.0
+0,Line Graph,China,1990,2503585300.1
+0,Line Graph,China,1991,2615306100.1
+0,Line Graph,China,1992,2754626768.4
+0,Line Graph,China,1993,2949851469.3
+0,Line Graph,China,1994,3130739652.8
+0,Line Graph,China,1995,3382552900.0
+0,Line Graph,China,1996,3494273700.0
+0,Line Graph,China,1997,3479732151.7
+0,Line Graph,China,1998,3410033899.0
+0,Line Graph,China,1999,3578053944.3
+0,Line Graph,China,2000,3661558609.5
+0,Line Graph,China,2001,3767322411.6
+0,Line Graph,China,2002,4220786444.8
+0,Line Graph,China,2003,4912252152.6
+0,Line Graph,China,2004,5310060598.3
+0,Line Graph,China,2005,5979685148.2
+0,Line Graph,China,2006,6635880250.6
+0,Line Graph,China,2007,7062696056.3
+0,Line Graph,China,2008,7599636748.2
+0,Line Graph,China,2009,8137651090.2
+0,Line Graph,China,2010,8808468342.8
+0,Line Graph,China,2011,9498934253.0
+0,Line Graph,China,2012,9793037168.4
+0,Line Graph,China,2013,9946149900.0
+0,Line Graph,China,2014,9946435834.8
+0,Line Graph,China,2015,9847241303.4
+0,Line Graph,China,2016,9827446550.0
+0,Line Graph,China,2017,10065046511.2
+0,Line Graph,China,2018,10448893500.0
+0,Line Graph,China,2019,10770524138.5
+0,Line Graph,China,2020,10986924607.6
+0,Line Graph,China,2021,11328504506.2
+0,Line Graph,China,2022,11803146512.4
+0,Line Graph,China,2023,12188515257.4
+0,Line Graph,China,2024,12278321600.0
+0,Line Graph,France,1870,44894000.0
+0,Line Graph,France,1871,44894000.0
+0,Line Graph,France,1872,44894000.0
+0,Line Graph,France,1874,44894000.0
+0,Line Graph,France,1879,72824200.0
+0,Line Graph,France,1880,72824200.0
+0,Line Graph,France,1881,72824200.0
+0,Line Graph,France,1882,72824200.0
+0,Line Graph,France,1883,72824200.0
+0,Line Graph,France,1884,72824200.0
+0,Line Graph,France,1885,72824200.0
+0,Line Graph,France,1886,72824200.0
+0,Line Graph,France,1887,72824200.0
+0,Line Graph,France,1888,72824200.0
+0,Line Graph,France,1889,72824200.0
+0,Line Graph,France,1893,100754400.0
+0,Line Graph,France,1894,100754400.0
+0,Line Graph,France,1895,100754400.0
+0,Line Graph,France,1896,100754400.0
+0,Line Graph,France,1897,100754400.0
+0,Line Graph,France,1898,100754400.0
+0,Line Graph,France,1900,128684600.0
+0,Line Graph,France,1902,100754400.0
+0,Line Graph,France,1903,128684600.0
+0,Line Graph,France,1905,128684600.0
+0,Line Graph,France,1906,128684600.0
+0,Line Graph,France,1907,128684600.0
+0,Line Graph,France,1911,156614800.0
+0,Line Graph,France,1912,156614800.0
+0,Line Graph,France,1913,146111505.1
+0,Line Graph,France,1914,110960733.9
+0,Line Graph,France,1915,100754400.0
+0,Line Graph,France,1916,100754400.0
+0,Line Graph,France,1917,100754400.0
+0,Line Graph,France,1918,100754400.0
+0,Line Graph,France,1919,114719500.0
+0,Line Graph,France,1920,128684600.0
+0,Line Graph,France,1921,128684600.0
+0,Line Graph,France,1922,156614800.0
+0,Line Graph,France,1923,184545000.0
+0,Line Graph,France,1925,212475200.0
+0,Line Graph,France,1926,212475200.0
+0,Line Graph,France,1927,212475200.0
+0,Line Graph,France,1928,212475200.0
+0,Line Graph,France,1930,212475200.0
+0,Line Graph,France,1931,212475200.0
+0,Line Graph,France,1932,184545000.0
+0,Line Graph,France,1933,184545000.0
+0,Line Graph,France,1934,184545000.0
+0,Line Graph,France,1935,184545000.0
+0,Line Graph,France,1936,184545000.0
+0,Line Graph,France,1937,212475200.0
+0,Line Graph,France,1938,184545000.0
+0,Line Graph,France,1939,170579900.0
+0,Line Graph,France,1958,268335600.0
+0,Line Graph,France,1959,268335600.0
+0,Line Graph,France,1960,296265800.0
+0,Line Graph,France,1961,324196000.0
+0,Line Graph,France,1962,324196000.0
+0,Line Graph,France,1963,338161100.0
+0,Line Graph,France,1964,352126200.0
+0,Line Graph,France,1965,352126200.0
+0,Line Graph,France,1966,380056400.0
+0,Line Graph,France,1969,435916800.0
+0,Line Graph,France,1970,463847000.0
+0,Line Graph,France,1971,491777200.0
+0,Line Graph,France,1972,519707400.0
+0,Line Graph,France,1973,519707400.0
+0,Line Graph,France,1974,519707400.0
+0,Line Graph,France,1975,491777200.0
+0,Line Graph,France,1976,519707400.0
+0,Line Graph,France,1977,519707400.0
+0,Line Graph,France,1978,519707400.0
+0,Line Graph,France,1979,519707400.0
+0,Line Graph,France,1980,491777200.0
+0,Line Graph,France,1981,463847000.0
+0,Line Graph,France,1982,435916800.0
+0,Line Graph,France,1983,407986600.0
+0,Line Graph,France,1984,407986600.0
+0,Line Graph,France,1986,380056400.0
+0,Line Graph,France,1987,380056400.0
+0,Line Graph,France,1988,380056400.0
+0,Line Graph,France,1990,394021500.0
+0,Line Graph,France,1991,407986600.0
+0,Line Graph,France,1992,394021500.0
+0,Line Graph,France,1993,380056400.0
+0,Line Graph,France,1994,380056400.0
+0,Line Graph,France,1995,380056400.0
+0,Line Graph,France,1997,380056400.0
+0,Line Graph,France,1998,407986600.0
+0,Line Graph,France,1999,407986600.0
+0,Line Graph,France,2000,407986600.0
+0,Line Graph,France,2001,407986600.0
+0,Line Graph,France,2002,407986600.0
+0,Line Graph,France,2003,407986600.0
+0,Line Graph,France,2004,407986600.0
+0,Line Graph,France,2005,407986600.0
+0,Line Graph,France,2006,407986600.0
+0,Line Graph,France,2007,380056400.0
+0,Line Graph,France,2008,380056400.0
+0,Line Graph,France,2010,352126200.0
+0,Line Graph,France,2011,352126200.0
+0,Line Graph,France,2012,352126200.0
+0,Line Graph,France,2013,352126200.0
+0,Line Graph,France,2014,324196000.0
+0,Line Graph,France,2015,324196000.0
+0,Line Graph,France,2016,324196000.0
+0,Line Graph,France,2017,324196000.0
+0,Line Graph,France,2018,324196000.0
+0,Line Graph,France,2019,296265800.0
+0,Line Graph,France,2020,268335600.0
+0,Line Graph,Germany,1880,128684600.0
+0,Line Graph,Germany,1881,128684600.0
+0,Line Graph,Germany,1882,128684600.0
+0,Line Graph,Germany,1883,156614800.0
+0,Line Graph,Germany,1884,156614800.0
+0,Line Graph,Germany,1885,156614800.0
+0,Line Graph,Germany,1886,156614800.0
+0,Line Graph,Germany,1887,156614800.0
+0,Line Graph,Germany,1888,184545000.0
+0,Line Graph,Germany,1889,184545000.0
+0,Line Graph,Germany,1890,212475200.0
+0,Line Graph,Germany,1891,212475200.0
+0,Line Graph,Germany,1892,212475200.0
+0,Line Graph,Germany,1893,212475200.0
+0,Line Graph,Germany,1894,212475200.0
+0,Line Graph,Germany,1895,240405400.0
+0,Line Graph,Germany,1896,240405400.0
+0,Line Graph,Germany,1897,268335600.0
+0,Line Graph,Germany,1898,282300700.0
+0,Line Graph,Germany,1899,296265800.0
+0,Line Graph,Germany,1900,324196000.0
+0,Line Graph,Germany,1901,324196000.0
+0,Line Graph,Germany,1902,324196000.0
+0,Line Graph,Germany,1903,324196000.0
+0,Line Graph,Germany,1904,352126200.0
+0,Line Graph,Germany,1905,380056400.0
+0,Line Graph,Germany,1906,366091300.0
+0,Line Graph,Germany,1907,407986600.0
+0,Line Graph,Germany,1919,380056400.0
+0,Line Graph,Germany,1921,463847000.0
+0,Line Graph,Germany,1922,375858972.0
+0,Line Graph,Germany,1923,357010036.0
+0,Line Graph,Germany,1924,407986600.0
+0,Line Graph,Germany,1928,519707400.0
+0,Line Graph,Germany,1929,519707400.0
+0,Line Graph,Germany,1932,352126200.0
+0,Line Graph,Germany,1933,352126200.0
+0,Line Graph,Germany,1937,561602700.0
+0,Line Graph,Germany,1938,603498000.0
+0,Line Graph,Germany,1939,631428200.0
+0,Line Graph,Germany,1941,659358400.0
+0,Line Graph,Germany,1942,659358400.0
+0,Line Graph,Germany,1943,645393300.0
+0,Line Graph,Germany,1944,496661036.0
+0,Line Graph,Germany,1945,268335600.0
+0,Line Graph,Germany,1946,280201986.0
+0,Line Graph,Germany,1947,310230900.0
+0,Line Graph,Germany,1948,380056400.0
+0,Line Graph,Germany,1949,435916800.0
+0,Line Graph,Germany,1952,603498000.0
+0,Line Graph,Germany,1953,631428200.0
+0,Line Graph,Germany,1954,659358400.0
+0,Line Graph,Germany,1955,715218800.0
+0,Line Graph,Germany,1956,771079200.0
+0,Line Graph,Germany,1957,771079200.0
+0,Line Graph,Germany,1958,743149000.0
+0,Line Graph,Germany,1961,826939600.0
+0,Line Graph,Germany,1962,882800000.0
+0,Line Graph,Germany,1963,938660400.0
+0,Line Graph,Germany,1964,966590600.0
+0,Line Graph,Germany,1965,938660400.0
+0,Line Graph,Germany,1966,938660400.0
+0,Line Graph,Germany,1967,938660400.0
+0,Line Graph,Germany,1968,994520800.0
+0,Line Graph,Germany,1969,1036416100.0
+0,Line Graph,Germany,1970,1022451000.0
+0,Line Graph,Germany,1971,1022451000.0
+0,Line Graph,Germany,1975,1029088805.9
+0,Line Graph,Germany,1976,1078311400.0
+0,Line Graph,Germany,1977,1050381200.0
+0,Line Graph,Germany,1978,1078311400.0
+0,Line Graph,Germany,1979,1106241600.0
+0,Line Graph,Germany,1980,1078311400.0
+0,Line Graph,Germany,1981,1036416100.0
+0,Line Graph,Germany,1982,1022451000.0
+0,Line Graph,Germany,1983,1008485900.0
+0,Line Graph,Germany,1984,1022451000.0
+0,Line Graph,Germany,1986,1022451000.0
+0,Line Graph,Germany,1987,1022451000.0
+0,Line Graph,Germany,1988,1022451000.0
+0,Line Graph,Germany,1989,1008485900.0
+0,Line Graph,Germany,1990,1036416100.0
+0,Line Graph,Germany,1991,1008485900.0
+0,Line Graph,Germany,1992,966590600.0
+0,Line Graph,Germany,1993,938660400.0
+0,Line Graph,Germany,1994,938660400.0
+0,Line Graph,Germany,1995,938660400.0
+0,Line Graph,Germany,1996,938660400.0
+0,Line Graph,Germany,1999,882800000.0
+0,Line Graph,Germany,2000,882800000.0
+0,Line Graph,Germany,2001,910730200.0
+0,Line Graph,Germany,2002,882800000.0
+0,Line Graph,Germany,2003,882800000.0
+0,Line Graph,Germany,2005,854869800.0
+0,Line Graph,Germany,2006,868834900.0
+0,Line Graph,Germany,2008,826939600.0
+0,Line Graph,Germany,2009,799009400.0
+0,Line Graph,Germany,2010,799009400.0
+0,Line Graph,Germany,2011,799009400.0
+0,Line Graph,Germany,2012,812974500.0
+0,Line Graph,Germany,2013,812974500.0
+0,Line Graph,Germany,2014,799009400.0
+0,Line Graph,Germany,2015,799009400.0
+0,Line Graph,Germany,2016,799009400.0
+0,Line Graph,Germany,2017,771079200.0
+0,Line Graph,Germany,2018,729183900.0
+0,Line Graph,Germany,2019,673323500.0
+0,Line Graph,Germany,2020,659358400.0
+0,Line Graph,Germany,2021,659358400.0
+0,Line Graph,Germany,2022,644703811.8
+0,Line Graph,Germany,2023,575567800.0
+0,Line Graph,India,1858,0.0
+0,Line Graph,India,1859,0.0
+0,Line Graph,India,1860,0.0
+0,Line Graph,India,1861,0.0
+0,Line Graph,India,1862,0.0
+0,Line Graph,India,1863,0.0
+0,Line Graph,India,1864,0.0
+0,Line Graph,India,1865,0.0
+0,Line Graph,India,1866,0.0
+0,Line Graph,India,1867,0.0
+0,Line Graph,India,1868,0.0
+0,Line Graph,India,1869,0.0
+0,Line Graph,India,1870,0.0
+0,Line Graph,India,1871,0.0
+0,Line Graph,India,1872,0.0
+0,Line Graph,India,1873,0.0
+0,Line Graph,India,1874,0.0
+0,Line Graph,India,1875,0.0
+0,Line Graph,India,1876,0.0
+0,Line Graph,India,1877,0.0
+0,Line Graph,India,1878,0.0
+0,Line Graph,India,1879,0.0
+0,Line Graph,India,1880,0.0
+0,Line Graph,India,1881,0.0
+0,Line Graph,India,1882,0.0
+0,Line Graph,India,1883,0.0
+0,Line Graph,India,1884,0.0
+0,Line Graph,India,1885,0.0
+0,Line Graph,India,1886,0.0
+0,Line Graph,India,1887,0.0
+0,Line Graph,India,1888,0.0
+0,Line Graph,India,1889,0.0
+0,Line Graph,India,1890,0.0
+0,Line Graph,India,1891,0.0
+0,Line Graph,India,1892,0.0
+0,Line Graph,India,1893,0.0
+0,Line Graph,India,1894,0.0
+0,Line Graph,India,1903,16963800.0
+0,Line Graph,India,1904,16963800.0
+0,Line Graph,India,1905,16963800.0
+0,Line Graph,India,1906,16963800.0
+0,Line Graph,India,1907,16963800.0
+0,Line Graph,India,1908,16963800.0
+0,Line Graph,India,1909,16963800.0
+0,Line Graph,India,1910,16963800.0
+0,Line Graph,India,1911,16963800.0
+0,Line Graph,India,1912,16963800.0
+0,Line Graph,India,1913,16963800.0
+0,Line Graph,India,1914,16963800.0
+0,Line Graph,India,1915,16963800.0
+0,Line Graph,India,1916,16963800.0
+0,Line Graph,India,1920,16963800.0
+0,Line Graph,India,1936,44894000.0
+0,Line Graph,India,1937,44894000.0
+0,Line Graph,India,1938,44894000.0
+0,Line Graph,India,1939,44894000.0
+0,Line Graph,India,1940,44894000.0
+0,Line Graph,India,1955,72824200.0
+0,Line Graph,India,1956,72824200.0
+0,Line Graph,India,1959,100754400.0
+0,Line Graph,India,1960,100754400.0
+0,Line Graph,India,1961,100754400.0
+0,Line Graph,India,1962,128684600.0
+0,Line Graph,India,1963,128684600.0
+0,Line Graph,India,1964,128684600.0
+0,Line Graph,India,1965,156614800.0
+0,Line Graph,India,1966,156614800.0
+0,Line Graph,India,1967,156614800.0
+0,Line Graph,India,1968,156614800.0
+0,Line Graph,India,1970,184545000.0
+0,Line Graph,India,1971,184545000.0
+0,Line Graph,India,1972,184545000.0
+0,Line Graph,India,1973,212475200.0
+0,Line Graph,India,1974,212475200.0
+0,Line Graph,India,1975,226440300.0
+0,Line Graph,India,1976,240405400.0
+0,Line Graph,India,1978,268335600.0
+0,Line Graph,India,1979,268335600.0
+0,Line Graph,India,1980,296265800.0
+0,Line Graph,India,1981,296265800.0
+0,Line Graph,India,1982,324196000.0
+0,Line Graph,India,1983,352126200.0
+0,Line Graph,India,1984,352126200.0
+0,Line Graph,India,1985,394021500.0
+0,Line Graph,India,1986,435916800.0
+0,Line Graph,India,1987,449881900.0
+0,Line Graph,India,1988,505742300.0
+0,Line Graph,India,1992,659358400.0
+0,Line Graph,India,1993,687288600.0
+0,Line Graph,India,1994,715218800.0
+0,Line Graph,India,1995,771079200.0
+0,Line Graph,India,1996,826939600.0
+0,Line Graph,India,1997,854869800.0
+0,Line Graph,India,1998,903518312.6
+0,Line Graph,India,1999,966590600.0
+0,Line Graph,India,2000,994520800.0
+0,Line Graph,India,2001,994520800.0
+0,Line Graph,India,2002,1022451000.0
+0,Line Graph,India,2003,1080175587.6
+0,Line Graph,India,2004,1143247875.0
+0,Line Graph,India,2005,1216590418.3
+0,Line Graph,India,2006,1315703524.9
+0,Line Graph,India,2007,1400153075.1
+0,Line Graph,India,2008,1523822618.3
+0,Line Graph,India,2009,1622950300.0
+0,Line Graph,India,2010,1692761224.9
+0,Line Graph,India,2011,1776856458.9
+0,Line Graph,India,2012,1934369550.0
+0,Line Graph,India,2013,2028922656.0
+0,Line Graph,India,2014,2146641550.0
+0,Line Graph,India,2015,2252059961.8
+0,Line Graph,India,2016,2372176675.0
+0,Line Graph,India,2017,2454213830.9
+0,Line Graph,India,2018,2572867158.9
+0,Line Graph,India,2019,2530940004.6
+0,Line Graph,India,2020,2488786500.0
+0,Line Graph,India,2021,2677124053.5
+0,Line Graph,India,2022,2865844200.0
+0,Line Graph,India,2023,3089279556.7
+0,Line Graph,India,2024,3173076400.0
+0,Line Graph,United Kingdom,1778,16963800.0
+0,Line Graph,United Kingdom,1779,16963800.0
+0,Line Graph,United Kingdom,1780,16963800.0
+0,Line Graph,United Kingdom,1781,16963800.0
+0,Line Graph,United Kingdom,1782,16963800.0
+0,Line Graph,United Kingdom,1783,16963800.0
+0,Line Graph,United Kingdom,1784,16963800.0
+0,Line Graph,United Kingdom,1785,16963800.0
+0,Line Graph,United Kingdom,1786,16963800.0
+0,Line Graph,United Kingdom,1787,16963800.0
+0,Line Graph,United Kingdom,1788,16963800.0
+0,Line Graph,United Kingdom,1789,16963800.0
+0,Line Graph,United Kingdom,1790,16963800.0
+0,Line Graph,United Kingdom,1791,16963800.0
+0,Line Graph,United Kingdom,1792,16963800.0
+0,Line Graph,United Kingdom,1793,16963800.0
+0,Line Graph,United Kingdom,1794,16963800.0
+0,Line Graph,United Kingdom,1795,16963800.0
+0,Line Graph,United Kingdom,1796,16963800.0
+0,Line Graph,United Kingdom,1797,16963800.0
+0,Line Graph,United Kingdom,1798,16963800.0
+0,Line Graph,United Kingdom,1799,16963800.0
+0,Line Graph,United Kingdom,1800,16963800.0
+0,Line Graph,United Kingdom,1818,44894000.0
+0,Line Graph,United Kingdom,1819,44894000.0
+0,Line Graph,United Kingdom,1820,44894000.0
+0,Line Graph,United Kingdom,1821,44894000.0
+0,Line Graph,United Kingdom,1822,44894000.0
+0,Line Graph,United Kingdom,1823,44894000.0
+0,Line Graph,United Kingdom,1824,44894000.0
+0,Line Graph,United Kingdom,1825,44894000.0
+0,Line Graph,United Kingdom,1826,44894000.0
+0,Line Graph,United Kingdom,1827,44894000.0
+0,Line Graph,United Kingdom,1828,44894000.0
+0,Line Graph,United Kingdom,1829,44894000.0
+0,Line Graph,United Kingdom,1832,44894000.0
+0,Line Graph,United Kingdom,1833,44894000.0
+0,Line Graph,United Kingdom,1835,72824200.0
+0,Line Graph,United Kingdom,1836,72824200.0
+0,Line Graph,United Kingdom,1837,72824200.0
+0,Line Graph,United Kingdom,1838,72824200.0
+0,Line Graph,United Kingdom,1839,72824200.0
+0,Line Graph,United Kingdom,1840,72824200.0
+0,Line Graph,United Kingdom,1841,72824200.0
+0,Line Graph,United Kingdom,1842,72824200.0
+0,Line Graph,United Kingdom,1843,72824200.0
+0,Line Graph,United Kingdom,1845,100754400.0
+0,Line Graph,United Kingdom,1847,100754400.0
+0,Line Graph,United Kingdom,1848,100754400.0
+0,Line Graph,United Kingdom,1849,100754400.0
+0,Line Graph,United Kingdom,1851,100754400.0
+0,Line Graph,United Kingdom,1852,100754400.0
+0,Line Graph,United Kingdom,1853,100754400.0
+0,Line Graph,United Kingdom,1854,128684600.0
+0,Line Graph,United Kingdom,1855,128684600.0
+0,Line Graph,United Kingdom,1856,128684600.0
+0,Line Graph,United Kingdom,1857,128684600.0
+0,Line Graph,United Kingdom,1858,128684600.0
+0,Line Graph,United Kingdom,1859,156614800.0
+0,Line Graph,United Kingdom,1860,156614800.0
+0,Line Graph,United Kingdom,1861,156614800.0
+0,Line Graph,United Kingdom,1862,156614800.0
+0,Line Graph,United Kingdom,1863,184545000.0
+0,Line Graph,United Kingdom,1864,184545000.0
+0,Line Graph,United Kingdom,1865,184545000.0
+0,Line Graph,United Kingdom,1866,212475200.0
+0,Line Graph,United Kingdom,1867,212475200.0
+0,Line Graph,United Kingdom,1868,212475200.0
+0,Line Graph,United Kingdom,1869,212475200.0
+0,Line Graph,United Kingdom,1870,212475200.0
+0,Line Graph,United Kingdom,1871,240405400.0
+0,Line Graph,United Kingdom,1872,240405400.0
+0,Line Graph,United Kingdom,1874,240405400.0
+0,Line Graph,United Kingdom,1875,268335600.0
+0,Line Graph,United Kingdom,1876,268335600.0
+0,Line Graph,United Kingdom,1877,268335600.0
+0,Line Graph,United Kingdom,1878,268335600.0
+0,Line Graph,United Kingdom,1879,268335600.0
+0,Line Graph,United Kingdom,1880,296265800.0
+0,Line Graph,United Kingdom,1881,296265800.0
+0,Line Graph,United Kingdom,1882,296265800.0
+0,Line Graph,United Kingdom,1883,324196000.0
+0,Line Graph,United Kingdom,1890,352126200.0
+0,Line Graph,United Kingdom,1891,352126200.0
+0,Line Graph,United Kingdom,1892,352126200.0
+0,Line Graph,United Kingdom,1893,324196000.0
+0,Line Graph,United Kingdom,1894,352126200.0
+0,Line Graph,United Kingdom,1895,352126200.0
+0,Line Graph,United Kingdom,1896,380056400.0
+0,Line Graph,United Kingdom,1897,380056400.0
+0,Line Graph,United Kingdom,1898,380056400.0
+0,Line Graph,United Kingdom,1899,407986600.0
+0,Line Graph,United Kingdom,1900,407986600.0
+0,Line Graph,United Kingdom,1901,407986600.0
+0,Line Graph,United Kingdom,1902,407986600.0
+0,Line Graph,United Kingdom,1904,435916800.0
+0,Line Graph,United Kingdom,1905,435916800.0
+0,Line Graph,United Kingdom,1906,449881900.0
+0,Line Graph,United Kingdom,1907,463847000.0
+0,Line Graph,United Kingdom,1908,463847000.0
+0,Line Graph,United Kingdom,1909,463847000.0
+0,Line Graph,United Kingdom,1910,463847000.0
+0,Line Graph,United Kingdom,1911,463847000.0
+0,Line Graph,United Kingdom,1912,463847000.0
+0,Line Graph,United Kingdom,1913,491777200.0
+0,Line Graph,United Kingdom,1915,491777200.0
+0,Line Graph,United Kingdom,1916,491777200.0
+0,Line Graph,United Kingdom,1917,491777200.0
+0,Line Graph,United Kingdom,1918,463847000.0
+0,Line Graph,United Kingdom,1919,463847000.0
+0,Line Graph,United Kingdom,1920,442899350.0
+0,Line Graph,United Kingdom,1921,352078077.4
+0,Line Graph,United Kingdom,1922,421150362.9
+0,Line Graph,United Kingdom,1923,463847000.0
+0,Line Graph,United Kingdom,1924,463847000.0
+0,Line Graph,United Kingdom,1925,421304258.3
+0,Line Graph,United Kingdom,1926,323888448.2
+0,Line Graph,United Kingdom,1927,456645248.6
+0,Line Graph,United Kingdom,1928,463847000.0
+0,Line Graph,United Kingdom,1929,463847000.0
+0,Line Graph,United Kingdom,1930,435916800.0
+0,Line Graph,United Kingdom,1931,435916800.0
+0,Line Graph,United Kingdom,1932,407986600.0
+0,Line Graph,United Kingdom,1933,407986600.0
+0,Line Graph,United Kingdom,1934,435916800.0
+0,Line Graph,United Kingdom,1935,435916800.0
+0,Line Graph,United Kingdom,1936,463847000.0
+0,Line Graph,United Kingdom,1937,491777200.0
+0,Line Graph,United Kingdom,1938,463847000.0
+0,Line Graph,United Kingdom,1939,463847000.0
+0,Line Graph,United Kingdom,1940,491777200.0
+0,Line Graph,United Kingdom,1941,491777200.0
+0,Line Graph,United Kingdom,1942,491777200.0
+0,Line Graph,United Kingdom,1943,491777200.0
+0,Line Graph,United Kingdom,1944,463847000.0
+0,Line Graph,United Kingdom,1945,463847000.0
+0,Line Graph,United Kingdom,1946,463847000.0
+0,Line Graph,United Kingdom,1947,491777200.0
+0,Line Graph,United Kingdom,1948,491777200.0
+0,Line Graph,United Kingdom,1949,491777200.0
+0,Line Graph,United Kingdom,1950,505742300.0
+0,Line Graph,United Kingdom,1951,519707400.0
+0,Line Graph,United Kingdom,1952,519707400.0
+0,Line Graph,United Kingdom,1954,547637600.0
+0,Line Graph,United Kingdom,1955,575567800.0
+0,Line Graph,United Kingdom,1956,575567800.0
+0,Line Graph,United Kingdom,1957,547637600.0
+0,Line Graph,United Kingdom,1959,547637600.0
+0,Line Graph,United Kingdom,1960,575567800.0
+0,Line Graph,United Kingdom,1963,603498000.0
+0,Line Graph,United Kingdom,1964,603498000.0
+0,Line Graph,United Kingdom,1971,659358400.0
+0,Line Graph,United Kingdom,1972,631428200.0
+0,Line Graph,United Kingdom,1973,645393300.0
+0,Line Graph,United Kingdom,1974,603498000.0
+0,Line Graph,United Kingdom,1975,603498000.0
+0,Line Graph,United Kingdom,1976,603498000.0
+0,Line Graph,United Kingdom,1977,603498000.0
+0,Line Graph,United Kingdom,1978,603498000.0
+0,Line Graph,United Kingdom,1979,617463100.0
+0,Line Graph,United Kingdom,1980,575567800.0
+0,Line Graph,United Kingdom,1981,547637600.0
+0,Line Graph,United Kingdom,1982,547637600.0
+0,Line Graph,United Kingdom,1983,519707400.0
+0,Line Graph,United Kingdom,1984,519707400.0
+0,Line Graph,United Kingdom,1985,547637600.0
+0,Line Graph,United Kingdom,1988,575567800.0
+0,Line Graph,United Kingdom,1989,575567800.0
+0,Line Graph,United Kingdom,1990,603498000.0
+0,Line Graph,United Kingdom,1991,603498000.0
+0,Line Graph,United Kingdom,1992,575567800.0
+0,Line Graph,United Kingdom,1993,575567800.0
+0,Line Graph,United Kingdom,1994,575567800.0
+0,Line Graph,United Kingdom,1995,575567800.0
+0,Line Graph,United Kingdom,1996,575567800.0
+0,Line Graph,United Kingdom,1997,547637600.0
+0,Line Graph,United Kingdom,1998,547637600.0
+0,Line Graph,United Kingdom,1999,547637600.0
+0,Line Graph,United Kingdom,2001,575567800.0
+0,Line Graph,United Kingdom,2002,547637600.0
+0,Line Graph,United Kingdom,2006,547637600.0
+0,Line Graph,United Kingdom,2007,547637600.0
+0,Line Graph,United Kingdom,2008,519707400.0
+0,Line Graph,United Kingdom,2009,491777200.0
+0,Line Graph,United Kingdom,2010,491777200.0
+0,Line Graph,United Kingdom,2011,463847000.0
+0,Line Graph,United Kingdom,2012,463847000.0
+0,Line Graph,United Kingdom,2013,463847000.0
+0,Line Graph,United Kingdom,2014,435916800.0
+0,Line Graph,United Kingdom,2015,407986600.0
+0,Line Graph,United Kingdom,2016,380056400.0
+0,Line Graph,United Kingdom,2017,380056400.0
+0,Line Graph,United Kingdom,2018,366091300.0
+0,Line Graph,United Kingdom,2019,338161100.0
+0,Line Graph,United Kingdom,2020,324196000.0
+0,Line Graph,United Kingdom,2021,324196000.0
+0,Line Graph,United Kingdom,2022,296265800.0
+0,Line Graph,United Kingdom,2023,296265800.0
+0,Line Graph,United States,1800,0.0
+0,Line Graph,United States,1801,0.0
+0,Line Graph,United States,1802,0.0
+0,Line Graph,United States,1803,0.0
+0,Line Graph,United States,1804,0.0
+0,Line Graph,United States,1805,0.0
+0,Line Graph,United States,1806,0.0
+0,Line Graph,United States,1807,0.0
+0,Line Graph,United States,1808,0.0
+0,Line Graph,United States,1809,0.0
+0,Line Graph,United States,1810,0.0
+0,Line Graph,United States,1811,0.0
+0,Line Graph,United States,1812,0.0
+0,Line Graph,United States,1813,0.0
+0,Line Graph,United States,1814,0.0
+0,Line Graph,United States,1815,0.0
+0,Line Graph,United States,1816,0.0
+0,Line Graph,United States,1817,0.0
+0,Line Graph,United States,1818,0.0
+0,Line Graph,United States,1819,0.0
+0,Line Graph,United States,1820,0.0
+0,Line Graph,United States,1821,0.0
+0,Line Graph,United States,1822,0.0
+0,Line Graph,United States,1823,0.0
+0,Line Graph,United States,1824,0.0
+0,Line Graph,United States,1825,0.0
+0,Line Graph,United States,1826,0.0
+0,Line Graph,United States,1827,0.0
+0,Line Graph,United States,1828,0.0
+0,Line Graph,United States,1829,0.0
+0,Line Graph,United States,1830,0.0
+0,Line Graph,United States,1831,0.0
+0,Line Graph,United States,1832,0.0
+0,Line Graph,United States,1833,0.0
+0,Line Graph,United States,1834,0.0
+0,Line Graph,United States,1835,0.0
+0,Line Graph,United States,1836,0.0
+0,Line Graph,United States,1837,0.0
+0,Line Graph,United States,1838,0.0
+0,Line Graph,United States,1839,0.0
+0,Line Graph,United States,1840,0.0
+0,Line Graph,United States,1841,0.0
+0,Line Graph,United States,1842,0.0
+0,Line Graph,United States,1847,16963800.0
+0,Line Graph,United States,1848,16963800.0
+0,Line Graph,United States,1849,16963800.0
+0,Line Graph,United States,1850,16963800.0
+0,Line Graph,United States,1851,16963800.0
+0,Line Graph,United States,1852,16963800.0
+0,Line Graph,United States,1853,16963800.0
+0,Line Graph,United States,1854,16963800.0
+0,Line Graph,United States,1858,44894000.0
+0,Line Graph,United States,1859,44894000.0
+0,Line Graph,United States,1860,44894000.0
+0,Line Graph,United States,1861,44894000.0
+0,Line Graph,United States,1862,44894000.0
+0,Line Graph,United States,1863,44894000.0
+0,Line Graph,United States,1864,44894000.0
+0,Line Graph,United States,1865,44894000.0
+0,Line Graph,United States,1866,44894000.0
+0,Line Graph,United States,1867,72824200.0
+0,Line Graph,United States,1868,72824200.0
+0,Line Graph,United States,1870,100754400.0
+0,Line Graph,United States,1871,100754400.0
+0,Line Graph,United States,1872,128684600.0
+0,Line Graph,United States,1873,128684600.0
+0,Line Graph,United States,1874,128684600.0
+0,Line Graph,United States,1875,128684600.0
+0,Line Graph,United States,1876,128684600.0
+0,Line Graph,United States,1877,128684600.0
+0,Line Graph,United States,1878,142350644.0
+0,Line Graph,United States,1879,160127555.7
+0,Line Graph,United States,1880,179823617.6
+0,Line Graph,United States,1881,212475200.0
+0,Line Graph,United States,1882,213611171.4
+0,Line Graph,United States,1883,226097534.1
+0,Line Graph,United States,1884,268335600.0
+0,Line Graph,United States,1885,268335600.0
+0,Line Graph,United States,1886,282300700.0
+0,Line Graph,United States,1887,310230900.0
+0,Line Graph,United States,1888,352126200.0
+0,Line Graph,United States,1889,344017180.3
+0,Line Graph,United States,1890,395803415.3
+0,Line Graph,United States,1891,421951700.0
+0,Line Graph,United States,1892,435916800.0
+0,Line Graph,United States,1893,435916800.0
+0,Line Graph,United States,1894,435916800.0
+0,Line Graph,United States,1895,463847000.0
+0,Line Graph,United States,1896,491777200.0
+0,Line Graph,United States,1897,503073019.0
+0,Line Graph,United States,1898,552406861.7
+0,Line Graph,United States,1899,628758919.0
+0,Line Graph,United States,1900,670654219.0
+0,Line Graph,United States,1901,714428816.3
+0,Line Graph,United States,1902,778022098.9
+0,Line Graph,United States,1903,879215614.2
+0,Line Graph,United States,1904,893180714.2
+0,Line Graph,United States,1905,990888733.6
+0,Line Graph,United States,1906,1074857038.0
+0,Line Graph,United States,1907,1162312138.2
+0,Line Graph,United States,1908,1089363014.2
+0,Line Graph,United States,1909,1192887509.4
+0,Line Graph,United States,1910,1267053969.4
+0,Line Graph,United States,1911,1276207430.9
+0,Line Graph,United States,1912,1352844138.3
+0,Line Graph,United States,1913,1412993975.9
+0,Line Graph,United States,1914,1336185925.9
+0,Line Graph,United States,1915,1394491227.0
+0,Line Graph,United States,1916,1552818813.7
+0,Line Graph,United States,1917,1673610065.3
+0,Line Graph,United States,1918,1696221805.3
+0,Line Graph,United States,1919,1567089900.0
+0,Line Graph,United States,1920,1659597670.8
+0,Line Graph,United States,1921,1463891738.0
+0,Line Graph,United States,1922,1503604538.0
+0,Line Graph,United States,1923,1836672831.3
+0,Line Graph,United States,1924,1727688550.0
+0,Line Graph,United States,1925,1776325134.0
+0,Line Graph,United States,1926,1886242404.9
+0,Line Graph,United States,1927,1853224922.0
+0,Line Graph,United States,1928,1849725662.2
+0,Line Graph,United States,1929,1885686072.2
+0,Line Graph,United States,1930,1690329469.8
+0,Line Graph,United States,1931,1470483931.0
+0,Line Graph,United States,1932,1305316830.6
+0,Line Graph,United States,1933,1361944653.6
+0,Line Graph,United States,1934,1429823530.9
+0,Line Graph,United States,1935,1525194600.0
+0,Line Graph,United States,1936,1723310144.0
+0,Line Graph,United States,1937,1727218753.1
+0,Line Graph,United States,1938,1566329356.6
+0,Line Graph,United States,1939,1730036227.0
+0,Line Graph,United States,1940,1896881504.9
+0,Line Graph,United States,1941,2042150626.4
+0,Line Graph,United States,1942,2200288661.7
+0,Line Graph,United States,1943,2305238999.7
+0,Line Graph,United States,1944,2411796569.3
+0,Line Graph,United States,1945,2335101012.9
+0,Line Graph,United States,1946,2314852562.6
+0,Line Graph,United States,1947,2485435753.6
+0,Line Graph,United States,1948,2485548879.7
+0,Line Graph,United States,1949,2290454216.7
+0,Line Graph,United States,1950,2531272455.0
+0,Line Graph,United States,1951,2595642715.3
+0,Line Graph,United States,1952,2563381261.7
+0,Line Graph,United States,1953,2574185049.0
+0,Line Graph,United States,1954,2534383315.1
+0,Line Graph,United States,1955,2743492062.2
+0,Line Graph,United States,1956,2839695915.3
+0,Line Graph,United States,1957,2814315053.6
+0,Line Graph,United States,1958,2758892661.7
+0,Line Graph,United States,1959,2847109838.3
+0,Line Graph,United States,1960,2891389769.1
+0,Line Graph,United States,1961,2900970669.4
+0,Line Graph,United States,1962,3007765190.8
+0,Line Graph,United States,1963,3151845691.1
+0,Line Graph,United States,1964,3270832100.0
+0,Line Graph,United States,1965,3423760862.4
+0,Line Graph,United States,1966,3603005939.5
+0,Line Graph,United States,1967,3717929019.4
+0,Line Graph,United States,1968,3879128338.3
+0,Line Graph,United States,1969,4127474862.2
+0,Line Graph,United States,1970,4326228506.9
+0,Line Graph,United States,1971,4383565720.3
+0,Line Graph,United States,1972,4596829262.4
+0,Line Graph,United States,1973,4718457455.0
+0,Line Graph,United States,1974,4590764437.7
+0,Line Graph,United States,1975,4458429762.6
+0,Line Graph,United States,1976,4654967083.2
+0,Line Graph,United States,1977,4772334323.3
+0,Line Graph,United States,1978,4904748800.0
+0,Line Graph,United States,1979,4843264894.8
+0,Line Graph,United States,1980,4684782255.5
+0,Line Graph,United States,1981,4514113104.5
+0,Line Graph,United States,1982,4321973194.7
+0,Line Graph,United States,1983,4379257165.7
+0,Line Graph,United States,1984,4471796006.5
+0,Line Graph,United States,1985,4485795800.0
+0,Line Graph,United States,1986,4558592099.7
+0,Line Graph,United States,1987,4723140912.5
+0,Line Graph,United States,1988,4909518061.7
+0,Line Graph,United States,1989,5016469600.0
+0,Line Graph,United States,1990,5107456469.4
+0,Line Graph,United States,1991,5092151180.3
+0,Line Graph,United States,1992,5197056251.9
+0,Line Graph,United States,1993,5300102853.6
+0,Line Graph,United States,1994,5365597100.0
+0,Line Graph,United States,1995,5455854611.4
+0,Line Graph,United States,1996,5616366184.4
+0,Line Graph,United States,1997,5677598561.7
+0,Line Graph,United States,1998,5747424061.7
+0,Line Graph,United States,1999,5876636688.2
+0,Line Graph,United States,2000,5985670685.4
+0,Line Graph,United States,2001,5916738725.9
+0,Line Graph,United States,2002,5960757838.0
+0,Line Graph,United States,2003,6032624518.9
+0,Line Graph,United States,2004,6102163014.2
+0,Line Graph,United States,2005,6124985030.3
+0,Line Graph,United States,2006,6068018646.2
+0,Line Graph,United States,2007,6068281621.1
+0,Line Graph,United States,2008,5802407931.1
+0,Line Graph,United States,2009,5559881378.2
+0,Line Graph,United States,2010,5628940224.9
+0,Line Graph,United States,2011,5515560078.6
+0,Line Graph,United States,2012,5380126362.6
+0,Line Graph,United States,2013,5481484446.2
+0,Line Graph,United States,2014,5493372182.7
+0,Line Graph,United States,2015,5338094338.8
+0,Line Graph,United States,2016,5225946100.0
+0,Line Graph,United States,2017,5227587329.4
+0,Line Graph,United States,2018,5323460534.0
+0,Line Graph,United States,2019,5036294358.2
+0,Line Graph,United States,2020,4791924499.6
+0,Line Graph,United States,2021,4995433379.6
+0,Line Graph,United States,2022,5030434700.0
+0,Line Graph,United States,2023,4914750663.4
