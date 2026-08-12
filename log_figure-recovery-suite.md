@@ -246,3 +246,12 @@ Chronological record of wiki activity.
 - Honest caveat: GT count leaked to the 2 owid runs via n_gt_rows (staging strip missed it); did not inflate (both under-shot the known count) but is a bug to fix before a clean re-run
 - Evidence: overlays, trajectories, data.csv, scores.json in assets/freerein-transcript-2026-08-06/
 - Cross-refs [[Experiment-Free-Rein-vs-Structured-2026-08-05]], [[Analysis-Graph-Type-Characterization-2026-08-05]], [[Scoring-Rubric]]
+
+## [2026-08-12] analysis | attention-map visualization from free-rein zoom crops
+- by: Chris Sweet via claude-code
+- Filed [[Analysis-Attention-Map-Visualization-2026-08-12]]: answers "can we show where the extraction agent looks?"
+- Method: the saved zoom crops (z_*/zoom_*/crop_*/scatter_*) are the attention regions; multi-scale template matching relocates each onto the chart -> numbered box map (blue=calibrate, green=survey, red=ambiguity zoom) + Gaussian attention heatmap. Reusable script assets/attention-map-2026-08-12/attention_map.py
+- Result: el-94 (aedes) located 15/17 crops; heatmap hot band = day ~28-40 marker/curve fusion zone = visual proof zoom is surgical local-ambiguity resolution, not whole-chart. Other 3 charts have sparse maps (few/annotated crops)
+- Caveat filed: reconstruction is post-hoc + lower bound (only sees crops saved to disk, no temporal order); follow-up is a live per-step attention emitter that would make Lever-2/Lever-3 measurable
+- Evidence: el-94 heatmap+boxes and 3 other heatmaps in assets/attention-map-2026-08-12/
+- Cross-refs [[Experiment-Free-Rein-Transcript-Review-2026-08-06]], [[Analysis-Graph-Type-Characterization-2026-08-05]]
