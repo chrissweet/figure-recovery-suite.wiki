@@ -128,3 +128,4 @@ essentially closes.
 - [Corpus owid-r6-1](Corpus-owid-r6-1) — home of the dense-bubble and multi-line charts that drove Findings 3–4
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the skill whose forward pass these probes exercised
 - [Experiment: Free-Rein Transcript Review 2026-08-06](Experiment-Free-Rein-Transcript-Review-2026-08-06) — confirms and extends the "per-graph tool + surgical zoom" finding into a full 6-step skeleton plus a fixed set of 4 contaminant classes rediscovered every run (the improvement lever)
+- [Analysis: Attention-Map Visualization 2026-08-12](Analysis-Attention-Map-Visualization-2026-08-12) — shows the "surgical zoom" claim as an image: reconstructed attention concentrates on el-94's marker/curve fusion band, not uniformly across the chart

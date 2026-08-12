@@ -184,3 +184,4 @@ it is a **fixed 6-step skeleton failing in a fixed set of 4 contaminant classes 
 - [Analysis: Graph-Type Characterization 2026-08-05](Analysis-Graph-Type-Characterization-2026-08-05) — the per-graph-tool + surgical-zoom findings this transcript review confirms and extends into the 6-step skeleton
 - [Scoring Rubric](Scoring-Rubric) — the rubric whose matching layer Findings 4-5 show is the highest-leverage fix (out-of-range curve FN; missing error-bar GT)
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — the skill/cv_oracle whose tool surface Lever 2 would seed with the 4 contaminant fixes
+- [Analysis: Attention-Map Visualization 2026-08-12](Analysis-Attention-Map-Visualization-2026-08-12) — reconstructs this run's saved zoom crops into an attention heatmap/box map, making the 6-step-skeleton + surgical-zoom finding visual (el-94 attention concentrates on the fusion zone)
