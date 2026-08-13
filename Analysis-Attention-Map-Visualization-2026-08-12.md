@@ -99,3 +99,4 @@ crops written to disk, so it undercounts glances and cannot order them in time.
 - [Experiment: Free-Rein Transcript Review 2026-08-06](Experiment-Free-Rein-Transcript-Review-2026-08-06) — the source run whose saved crops this reconstructs; makes its "6-step skeleton + surgical zoom" narrative visual
 - [Analysis: Graph-Type Characterization 2026-08-05](Analysis-Graph-Type-Characterization-2026-08-05) — the "zoom is surgical local-ambiguity resolution" claim this analysis shows as an image
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — a live attention emitter would attach to this extractor's cv_oracle tool surface
+- [Analysis: Difficulty Taxonomy from Transcript Mining 2026-08-13](Analysis-Difficulty-Taxonomy-From-Transcripts-2026-08-13) — generalizes this spatial-attention mining into an effort-over-the-task difficulty taxonomy (perception vs structural vs semantic)
