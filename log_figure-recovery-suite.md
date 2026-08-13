@@ -255,3 +255,12 @@ Chronological record of wiki activity.
 - Caveat filed: reconstruction is post-hoc + lower bound (only sees crops saved to disk, no temporal order); follow-up is a live per-step attention emitter that would make Lever-2/Lever-3 measurable
 - Evidence: el-94 heatmap+boxes and 3 other heatmaps in assets/attention-map-2026-08-12/
 - Cross-refs [[Experiment-Free-Rein-Transcript-Review-2026-08-06]], [[Analysis-Graph-Type-Characterization-2026-08-05]]
+
+## [2026-08-13] analysis | difficulty taxonomy from transcript mining
+- by: Chris Sweet via claude-code
+- Filed [[Analysis-Difficulty-Taxonomy-From-Transcripts-2026-08-13]]: applied the "difficulty" lens (transcript as effort-saliency map) to the 4 free-rein transcripts + el-94 recompute, categorized
+- Taxonomy: 3 super-classes distinguished by the transcript's own language — Perception (PITFALL/iteration → converges → fixable), Structural (unrecoverable/hidden → abandoned → not fixable), Semantic (convention/interpolated → a decision)
+- Meta-finding: the trace separates difficulty effort CAN fix (perception) from difficulty it CANNOT (structural), GT-free; predicts recompute recovers resolution-limited fusion (el-94 8/8, 0.893→1.000) but not occlusion misses
+- Companion measurements filed to docs/saliency-experiment/: attention→miss AUC ~0.54 (region-level not point-level), el94 recompute 0.893→1.000, turkey AI-saliency experiment (same method on a natural image)
+- Effort magnitude proxy: raw-transcript bytes, el-94 4.4MB > life-exp 3.0 > annual-co2 0.8 > grouped-bar 0.4; fusion recompute 10.7MB
+- Cross-refs [[Experiment-Free-Rein-Transcript-Review-2026-08-06]], [[Analysis-Attention-Map-Visualization-2026-08-12]], [[Scoring-Rubric]]
