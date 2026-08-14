@@ -18,6 +18,11 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 - [Scoring Rubric](Scoring-Rubric) — TP/FN/FP matching with per-axis tolerances; corpus aggregates (Precision / Recall / F1 / Jaccard)
 - [Calibration Schema v1.0](Calibration-Schema-v1) — JSON format every extractor emits; offset + ratios + closed-form formula + worked example
 
+**Saliency & Difficulty**
+- [Concept: Transcript Saliency](Concept-Transcript-Saliency) — the transcript as a GT-free saliency/difficulty map over the task; hub for the investigation
+- [Analysis: Attention Predicts Error 2026-08-13](Analysis-Attention-Predicts-Error-2026-08-13) — attention→miss AUC ~0.54 (region-level); region-targeted recompute recovers el-94 8/8 (0.893→1.000)
+- [Analysis: Difficulty Taxonomy 2026-08-13](Analysis-Difficulty-Taxonomy-From-Transcripts-2026-08-13) — Perception / Structural / Semantic difficulty, distinguished by the transcript's own language; validated by recompute recoverability
+
 **Corpora**
 - [Corpus aedes-aegypti-2014](Corpus-aedes-aegypti-2014) — 8 charts, 251 GT points; surfaces 3 documented failure modes
 

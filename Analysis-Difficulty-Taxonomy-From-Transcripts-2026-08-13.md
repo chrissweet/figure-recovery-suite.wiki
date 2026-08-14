@@ -1,8 +1,10 @@
 ---
 type: analysis
-up: "[[index_figure-recovery-suite]]"
+up: "[[Concept-Transcript-Saliency]]"
 extends:
   - "[[Analysis-Attention-Map-Visualization-2026-08-12]]"
+supports:
+  - "[[Concept-Transcript-Saliency]]"
 derived_from:
   - "[[Experiment-Free-Rein-Transcript-Review-2026-08-06]]"
   - "[[Analysis-Attention-Map-Visualization-2026-08-12]]"
@@ -83,11 +85,24 @@ distinguishable in the trace. Note the companion measurement: attention density 
 a **region-level** difficulty signal, not point-level (attention->miss AUC ~0.54,
 near chance), so target regions, not individual points.
 
-## Open follow-ups
+## Validation (measured 2026-08-13)
 
-- **Validate the taxonomy against measured outcome**: perception regions should be
-  recoverable (recompute lowers error), structural regions should stay missed
-  regardless of effort. Closes the loop from difficulty-language to recoverability.
+The recoverability prediction was tested: the same dedicated high-res recompute was
+applied to a perception case and a structural case ([Analysis: Attention Predicts
+Error 2026-08-13](Analysis-Attention-Predicts-Error-2026-08-13)):
+
+| chart | class | misses | recompute recovered | rate |
+|---|---|---|---|---|
+| el-94 (aedes) | Perception (resolution-limited fusion) | 8 | 8 | **100%** |
+| life-exp (owid) | Structural (occlusion + density) | 54 | 20 | **~37%** |
+
+Confirmed: effort fixes perception, not structural. The ~37% floor is genuine
+occlusion ("no distinct pixels to recover"); the recovered ~20 were perception
+misses hiding inside a structural chart. Operational definition: **structural
+difficulty is "the miss that survives recompute."** (Caveat: dense-bubble matching
+is noisy; the robust result is the 100% vs ~37% contrast, not the exact number.)
+
+## Open follow-ups
 - **Generalize beyond vision**: the same effort-mining applies to code (retries /
   churn) and reading (re-reads / dwell); alignment with human effort traces
   (review-comment density, reading-time) is the path to a saliency paper.
@@ -96,6 +111,8 @@ near chance), so target regions, not individual points.
 
 ## See also
 
+- [Concept: Transcript Saliency](Concept-Transcript-Saliency) — the hub; this taxonomy is its difficulty-categorization arm
+- [Analysis: Attention Predicts Error 2026-08-13](Analysis-Attention-Predicts-Error-2026-08-13) — supplies the recompute contrast (100% vs ~37%) validating this taxonomy's recoverability claim
 - [Experiment: Free-Rein Transcript Review 2026-08-06](Experiment-Free-Rein-Transcript-Review-2026-08-06) — the transcripts this mines; its "4 contaminant classes" are the Perception rows here
 - [Analysis: Attention-Map Visualization 2026-08-12](Analysis-Attention-Map-Visualization-2026-08-12) — the effort-mining method this generalizes from spatial attention to task difficulty
 - [Scoring Rubric](Scoring-Rubric) — the measured error these difficulty categories aim to predict GT-free

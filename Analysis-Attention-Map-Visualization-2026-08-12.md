@@ -100,3 +100,5 @@ crops written to disk, so it undercounts glances and cannot order them in time.
 - [Analysis: Graph-Type Characterization 2026-08-05](Analysis-Graph-Type-Characterization-2026-08-05) — the "zoom is surgical local-ambiguity resolution" claim this analysis shows as an image
 - [Extractor graph-data-extraction](Extractor-graph-data-extraction) — a live attention emitter would attach to this extractor's cv_oracle tool surface
 - [Analysis: Difficulty Taxonomy from Transcript Mining 2026-08-13](Analysis-Difficulty-Taxonomy-From-Transcripts-2026-08-13) — generalizes this spatial-attention mining into an effort-over-the-task difficulty taxonomy (perception vs structural vs semantic)
+- [Concept: Transcript Saliency](Concept-Transcript-Saliency) — the hub that frames this attention map as one instance of transcript-as-saliency
+- [Analysis: Attention Predicts Error 2026-08-13](Analysis-Attention-Predicts-Error-2026-08-13) — samples these attention maps to measure attention→error (AUC ~0.54) and region-targeted recompute
