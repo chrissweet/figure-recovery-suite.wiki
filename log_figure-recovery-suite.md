@@ -264,3 +264,12 @@ Chronological record of wiki activity.
 - Companion measurements filed to docs/saliency-experiment/: attention→miss AUC ~0.54 (region-level not point-level), el94 recompute 0.893→1.000, turkey AI-saliency experiment (same method on a natural image)
 - Effort magnitude proxy: raw-transcript bytes, el-94 4.4MB > life-exp 3.0 > annual-co2 0.8 > grouped-bar 0.4; fusion recompute 10.7MB
 - Cross-refs [[Experiment-Free-Rein-Transcript-Review-2026-08-06]], [[Analysis-Attention-Map-Visualization-2026-08-12]], [[Scoring-Rubric]]
+
+## [2026-08-13] ingest | saliency investigation consolidated into the wiki
+- by: Chris Sweet via claude-code
+- Created hub [[Concept-Transcript-Saliency]]: the transcript as a GT-free saliency/difficulty map over the task; generalizes spatial zoom-attention to effort over any task (vision/code/reading); the dev loop (hypothesis→run→mine→recalibrate) as effort-saliency-guided iteration; research direction = alignment with human cognitive effort
+- Created [[Analysis-Attention-Predicts-Error-2026-08-13]]: attention→miss AUC ≈ 0.54 (region-level, NOT point-level); region-targeted recompute of el-94's fusion band at 6× recovered 8/8 misses (recall 0.893→1.000, 0 hallucinations, GT-free action)
+- Validated the difficulty taxonomy against recoverability: same recompute recovers 100% of perception misses (el-94) vs ~37% of structural misses (life-exp); structural floor = genuine occlusion. Folded into [[Analysis-Difficulty-Taxonomy-From-Transcripts-2026-08-13]], resolving its open follow-up
+- Added new top-level index+Home category "Saliency & Difficulty" grouping the 4 pages (concept, attention-map, attention-predicts-error, difficulty-taxonomy)
+- Natural-image demo (turkeys) + A−D diff and all measurements filed to docs/saliency-experiment/
+- Cross-refs [[Analysis-Attention-Map-Visualization-2026-08-12]], [[Experiment-Free-Rein-Transcript-Review-2026-08-06]], [[Scoring-Rubric]]
