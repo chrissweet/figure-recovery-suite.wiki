@@ -56,6 +56,10 @@ the targets and leaves the *process gold* — attention spent on decoys (a log, 
 patch: ~92% of the residual mass) and cold, never-attended regions. Shows the method
 is not chart-specific and that the informative signal is the process, not the answer.
 
+![A minus D: attention vs detection on the turkey image](assets/saliency-2026-08-13/attention_minus_detection.png)
+
+*A (attention/process, from the crops inspected) vs D (detection, where the turkeys are) vs A−D. Red = attention with no target (the log, the moss patch); blue = target found with little dedicated effort. The residual isolates the process from the answer.*
+
 Honest framing: this is **behavioral** saliency (where the model chose to look,
 GT-free), not gradient/encoder-internal saliency. The action (flag the region) is
 GT-free; only the *scoring* of the recompute used GT.

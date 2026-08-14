@@ -45,7 +45,13 @@ compute AUC of attention → P(miss).
 AUC ≈ 0.54 is barely above chance. Misses **cluster** in high-attention zones
 (el-94's 8 misses all sit in the single hottest blob), but those zones are dominated
 by correctly-recovered points, so attention cannot discriminate the individual
-failures. **Consequence: per-point uncertainty and per-point compute allocation are
+failures.
+
+![el-94 misses in the hottest attention zone](assets/saliency-2026-08-13/el94_attention_vs_miss.png)
+
+*el-94: attention heatmap with GT points (green = recovered, red = missed). Every miss sits in the hottest zone, yet the zone is full of recovered points — hence AUC ≈ 0.53.*
+
+![Attention→miss ROC](assets/saliency-2026-08-13/attention_error_ROC.png) **Consequence: per-point uncertainty and per-point compute allocation are
 NOT justified; the signal is region-level.** (Caveat: attention reconstructed from
 broad zoom crops; a finer effort signal — revisits, zoom depth — might discriminate
 better.)
@@ -63,6 +69,14 @@ The misses were a *resolution artifact* — three marker types fuse at native sc
 and separate at 6×. The attention map only had to say *where* to spend the expensive
 pass (~5% of the image). The action needs no GT; only this measurement of success
 does.
+
+![el-94 fusion band at 6x](assets/saliency-2026-08-13/el94_fusion_zoom.png)
+
+*The hot band at 6×: the three marker types (black circles, gray squares, open diamonds) that fuse at native resolution become separable — a resolution artifact, not lost information.*
+
+![el-94 recompute detections](assets/saliency-2026-08-13/el94_recompute_overlay.png)
+
+*The dedicated recompute's detected markers on the fusion band; all 8 original misses recovered, 0 hallucinations.*
 
 ### The recompute recovers perception difficulty, not structural
 
