@@ -273,3 +273,9 @@ Chronological record of wiki activity.
 - Added new top-level index+Home category "Saliency & Difficulty" grouping the 4 pages (concept, attention-map, attention-predicts-error, difficulty-taxonomy)
 - Natural-image demo (turkeys) + A−D diff and all measurements filed to docs/saliency-experiment/
 - Cross-refs [[Analysis-Attention-Map-Visualization-2026-08-12]], [[Experiment-Free-Rein-Transcript-Review-2026-08-06]], [[Scoring-Rubric]]
+
+
+## [2026-10-15] decision | Migrated to the llm-wiki plugin layout
+
+- by: Christopher Sweet via claude
+- The wiki moved from `wiki/figure-recovery-suite.wiki/` to `.llm-wiki/` with the LA3D-LLM-Agents/llm-wiki-utilities migration tool; the template's scaffolding, test harness, CI and `CLAUDE.md` were removed from the host repository. What `CLAUDE.md` said beyond the plugin's guidance is now on [Home](Home_figure-recovery-suite) under "Repository orientation".
